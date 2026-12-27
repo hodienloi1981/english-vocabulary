@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Học từ vựng tiếng Anh A2 qua thẻ học, phiên âm, ví dụ song ngữ và trắc nghiệm theo chủ đề.">
+  <title>Wordly · Học từ vựng tiếng Anh A2</title>
+  <link rel="icon" href="./assets/logo.svg">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <div class="brand"><img src="./assets/logo.svg" width="44" height="44" alt="">Wordly</div>
+      <nav aria-label="Chế độ học">
+        <button data-mode="cards" aria-pressed="true"><span data-icon="cards"></span>Thẻ học</button>
+        <button data-mode="quiz"><span data-icon="quiz"></span>Trắc nghiệm</button>
+        <button data-mode="library"><span data-icon="book"></span>Kho từ</button>
+      </nav>
+      <button data-mode="saved" class="outline"><span data-icon="save"></span>Đã lưu <b id="savedCount">0</b></button>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>Vui lòng bật JavaScript để tải từ vựng.</noscript>
+    <div id="loading" role="status">Đang tải từ vựng…</div>
+    <div id="app" hidden>
+      <div class="toolbar">
+        <div class="title"><h1 id="heading">Thẻ từ vựng</h1><span class="level">A2</span></div>
+        <div class="tools">
+          <label class="picker">
+            <span data-icon="grid"></span>
+            <select id="topic" aria-label="Chủ đề"></select>
+            <span data-icon="down"></span>
+          </label>
+          <button class="outline" id="shuffle"><span data-icon="shuffle"></span>Trộn thẻ</button>
+        </div>
+      </div>
+
+      <section id="cards" aria-label="Thẻ học" class="columns">
+        <div>
+          <article class="panel flash">
+            <div class="line">
+              <span id="position"></span>
+              <div id="track" aria-hidden="true"></div>
+              <button id="save" class="square" aria-label="Lưu từ" title="Lưu từ"><span data-icon="save"></span></button>
+            </div>
+            <div class="face" aria-live="polite">
+              <img id="art" width="370" height="202" alt="">
+              <div class="word"><h2 id="word" lang="en"></h2><button class="speak" id="speak" title="Nghe phát âm" aria-label="Nghe phát âm"><span data-icon="sound"></span></button></div>
+              <div class="info"><span id="ipa" lang="en"></span><span id="pos"></span></div>
+              <div id="details" hidden>
+                <h3 id="meaning"></h3>
+                <p lang="en" id="example"></p><p id="translation"></p>
+                <div class="phrase"><b id="phrase" lang="en"></b> <span id="phraseMeaning"></span></div>
+              </div>
+            </div>
+            <button id="flip" class="primary"><span data-icon="flip"></span><span id="flipText">Xem nghĩa</span></button>
+          </article>
+          <div class="controls">
+            <button id="prev" class="outline" aria-label="Thẻ trước"><span data-icon="left"></span>Trước</button>
+            <button id="known" class="outline"><span data-icon="check"></span><span id="knownText">Đã nhớ</span></button>
+            <button id="next" class="outline" aria-label="Thẻ tiếp theo">Tiếp<span data-icon="right"></span></button>
+          </div>
+          <div class="shortcuts"><kbd>←</kbd><kbd>→</kbd> Chuyển thẻ <kbd>Space</kbd> Lật thẻ <kbd>S</kbd> Phát âm</div>
+        </div>
+        <aside class="panel">
+          <div class="line"><h2>Từ trong bài</h2><span id="progress"></span></div>
+          <div id="list"></div>
+        </aside>
+      </section>
+
+      <section id="quiz" class="panel" aria-label="Bài trắc nghiệm" hidden>
+        <div id="question" aria-live="polite"></div>
+        <div id="answers"></div>
+        <p id="feedback" role="status"></p>
+        <button id="continue" class="primary" hidden></button>
+      </section>
+      <section id="library" class="panel" aria-label="Danh sách từ" hidden>
+        <input type="search" id="search" aria-label="Tìm từ" placeholder="Tìm từ tiếng Anh hoặc nghĩa tiếng Việt…">
+        <p id="results" role="status"></p>
+        <div id="entries"></div>
+      </section>
+    </div>
+    <p id="notice" role="status"></p>
+  </main>
+</body>
+</html>
