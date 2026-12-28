@@ -7678,5 +7678,197 @@
     "translation": "Tôi muốn cảm ơn bạn vì đã giúp đỡ.",
     "collocation": "thank you",
     "collocationMeaning": "cảm ơn bạn"
+  },
+  {
+    "id": "directions",
+    "topic": "Vị trí và chỉ đường",
+    "word": "directions",
+    "ipa": "/daɪˈrekʃənz/",
+    "pos": "Danh từ số nhiều",
+    "meaning": "Chỉ dẫn đường đi.",
+    "example": "Excuse me, can you give me directions?",
+    "translation": "Xin lỗi, bạn có thể chỉ đường cho tôi không?",
+    "collocation": "ask for directions",
+    "collocationMeaning": "hỏi đường",
+    "examples": [
+      {
+        "en": "Excuse me, can you give me directions?",
+        "vi": "Xin lỗi, bạn có thể chỉ đường cho tôi không?"
+      },
+      {
+        "en": "I asked a woman for directions.",
+        "vi": "Tôi hỏi một người phụ nữ đường đi."
+      },
+      {
+        "en": "We followed the directions on our phones.",
+        "vi": "Chúng tôi đi theo hướng dẫn trên điện thoại."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "ask for directions",
+        "vi": "hỏi đường"
+      },
+      {
+        "en": "give directions",
+        "vi": "chỉ đường"
+      },
+      {
+        "en": "follow directions",
+        "vi": "làm theo chỉ dẫn"
+      },
+      {
+        "en": "clear directions",
+        "vi": "chỉ dẫn rõ ràng"
+      },
+      {
+        "en": "directions to the station",
+        "vi": "chỉ dẫn đường đến nhà ga"
+      }
+    ]
+  },
+  {
+    "id": "entrance",
+    "topic": "Vị trí và chỉ đường",
+    "word": "entrance",
+    "ipa": "/ˈentrəns/",
+    "pos": "Danh từ",
+    "meaning": "Lối vào, cửa vào.",
+    "example": "The entrance is next to the café.",
+    "translation": "Lối vào nằm cạnh quán cà phê.",
+    "collocation": "main entrance",
+    "collocationMeaning": "lối vào chính",
+    "examples": [
+      {
+        "en": "The entrance is next to the café.",
+        "vi": "Lối vào nằm cạnh quán cà phê."
+      },
+      {
+        "en": "Let's meet at the main entrance.",
+        "vi": "Chúng ta gặp nhau ở lối vào chính nhé."
+      },
+      {
+        "en": "Is this the entrance to the library?",
+        "vi": "Đây có phải lối vào thư viện không?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "main entrance",
+        "vi": "lối vào chính"
+      },
+      {
+        "en": "front entrance",
+        "vi": "lối vào phía trước"
+      },
+      {
+        "en": "side entrance",
+        "vi": "lối vào bên hông"
+      },
+      {
+        "en": "entrance door",
+        "vi": "cửa ra vào"
+      },
+      {
+        "en": "entrance to a building",
+        "vi": "lối vào một tòa nhà"
+      }
+    ]
+  },
+  {
+    "id": "exit",
+    "topic": "Vị trí và chỉ đường",
+    "word": "exit",
+    "ipa": "/ˈeksɪt/",
+    "pos": "Danh từ",
+    "meaning": "Lối ra, cửa ra.",
+    "example": "Where is the nearest exit?",
+    "translation": "Lối ra gần nhất ở đâu?",
+    "collocation": "emergency exit",
+    "collocationMeaning": "lối thoát hiểm",
+    "examples": [
+      {
+        "en": "Where is the nearest exit?",
+        "vi": "Lối ra gần nhất ở đâu?"
+      },
+      {
+        "en": "The exit is on your left.",
+        "vi": "Lối ra ở bên trái bạn."
+      },
+      {
+        "en": "Please keep the emergency exit clear.",
+        "vi": "Vui lòng không chắn lối thoát hiểm."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "emergency exit",
+        "vi": "lối thoát hiểm"
+      },
+      {
+        "en": "fire exit",
+        "vi": "lối thoát hiểm khi có cháy"
+      },
+      {
+        "en": "nearest exit",
+        "vi": "lối ra gần nhất"
+      },
+      {
+        "en": "exit sign",
+        "vi": "biển chỉ dẫn lối ra"
+      },
+      {
+        "en": "exit door",
+        "vi": "cửa thoát ra"
+      }
+    ]
+  },
+  {
+    "id": "petrol",
+    "topic": "Đi lại",
+    "word": "petrol",
+    "ipa": "/ˈpetrəl/",
+    "pos": "Danh từ không đếm được",
+    "meaning": "Xăng (Anh–Anh; Anh–Mỹ thường dùng gas hoặc gasoline).",
+    "example": "We need some petrol before we go.",
+    "translation": "Chúng ta cần đổ xăng trước khi đi.",
+    "collocation": "petrol station",
+    "collocationMeaning": "trạm xăng",
+    "examples": [
+      {
+        "en": "We need some petrol before we go.",
+        "vi": "Chúng ta cần đổ xăng trước khi đi."
+      },
+      {
+        "en": "Is there a petrol station near here?",
+        "vi": "Gần đây có cây xăng không?"
+      },
+      {
+        "en": "My car uses very little petrol.",
+        "vi": "Xe của tôi tốn rất ít xăng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "petrol station",
+        "vi": "trạm xăng"
+      },
+      {
+        "en": "petrol prices",
+        "vi": "giá xăng"
+      },
+      {
+        "en": "petrol tank",
+        "vi": "bình xăng"
+      },
+      {
+        "en": "petrol engine",
+        "vi": "động cơ chạy xăng"
+      },
+      {
+        "en": "run out of petrol",
+        "vi": "hết xăng"
+      }
+    ]
   }
 ]
