@@ -7870,5 +7870,149 @@
         "vi": "hết xăng"
       }
     ]
+  },
+  {
+    "id": "cupboard",
+    "topic": "Đồ dùng trong nhà",
+    "word": "cupboard",
+    "ipa": "/ˈkʌbəd/",
+    "pos": "Danh từ",
+    "meaning": "Tủ có cửa, dùng để đựng đồ.",
+    "example": "The cups are in the cupboard.",
+    "translation": "Những chiếc cốc ở trong tủ.",
+    "collocation": "kitchen cupboard",
+    "collocationMeaning": "tủ bếp",
+    "examples": [
+      {
+        "en": "The cups are in the cupboard.",
+        "vi": "Những chiếc cốc ở trong tủ."
+      },
+      {
+        "en": "I keep my tea in this cupboard.",
+        "vi": "Tôi để trà trong chiếc tủ này."
+      },
+      {
+        "en": "Please close the cupboard door.",
+        "vi": "Hãy đóng cửa tủ."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "kitchen cupboard",
+        "vi": "tủ bếp"
+      },
+      {
+        "en": "cupboard door",
+        "vi": "cửa tủ"
+      },
+      {
+        "en": "cupboard space",
+        "vi": "không gian chứa đồ trong tủ"
+      },
+      {
+        "en": "built-in cupboard",
+        "vi": "tủ âm tường"
+      },
+      {
+        "en": "open the cupboard",
+        "vi": "mở tủ"
+      }
+    ]
+  },
+  {
+    "id": "washing-machine",
+    "topic": "Đồ dùng trong nhà",
+    "word": "washing machine",
+    "ipa": "/ˈwɒʃɪŋ məˌʃiːn/",
+    "pos": "Danh từ",
+    "meaning": "Máy giặt.",
+    "example": "I put my clothes in the washing machine.",
+    "translation": "Tôi cho quần áo vào máy giặt.",
+    "collocation": "load the washing machine",
+    "collocationMeaning": "cho đồ vào máy giặt",
+    "examples": [
+      {
+        "en": "I put my clothes in the washing machine.",
+        "vi": "Tôi cho quần áo vào máy giặt."
+      },
+      {
+        "en": "The washing machine is in the bathroom.",
+        "vi": "Máy giặt ở trong phòng tắm."
+      },
+      {
+        "en": "Our washing machine is very quiet.",
+        "vi": "Máy giặt nhà tôi hoạt động rất êm."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "load the washing machine",
+        "vi": "cho đồ vào máy giặt"
+      },
+      {
+        "en": "empty the washing machine",
+        "vi": "lấy đồ ra khỏi máy giặt"
+      },
+      {
+        "en": "switch on the washing machine",
+        "vi": "bật máy giặt"
+      },
+      {
+        "en": "washing machine cycle",
+        "vi": "chu trình giặt"
+      },
+      {
+        "en": "front-loading washing machine",
+        "vi": "máy giặt cửa trước"
+      }
+    ]
+  },
+  {
+    "id": "furniture",
+    "topic": "Đồ dùng trong nhà",
+    "word": "furniture",
+    "ipa": "/ˈfɜːnɪtʃə(r)/",
+    "pos": "Danh từ không đếm được",
+    "meaning": "Đồ nội thất.",
+    "example": "We need some new furniture.",
+    "translation": "Chúng tôi cần một ít đồ nội thất mới.",
+    "collocation": "wooden furniture",
+    "collocationMeaning": "đồ nội thất bằng gỗ",
+    "examples": [
+      {
+        "en": "We need some new furniture.",
+        "vi": "Chúng tôi cần một ít đồ nội thất mới."
+      },
+      {
+        "en": "The room has very little furniture.",
+        "vi": "Căn phòng có rất ít đồ nội thất."
+      },
+      {
+        "en": "They bought furniture for their new home.",
+        "vi": "Họ mua đồ nội thất cho nhà mới."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "wooden furniture",
+        "vi": "đồ nội thất bằng gỗ"
+      },
+      {
+        "en": "office furniture",
+        "vi": "đồ nội thất văn phòng"
+      },
+      {
+        "en": "garden furniture",
+        "vi": "đồ nội thất sân vườn"
+      },
+      {
+        "en": "a piece of furniture",
+        "vi": "một món đồ nội thất"
+      },
+      {
+        "en": "furniture store",
+        "vi": "cửa hàng nội thất"
+      }
+    ]
   }
 ]
