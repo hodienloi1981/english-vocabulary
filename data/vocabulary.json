@@ -8014,5 +8014,149 @@
         "vi": "cửa hàng nội thất"
       }
     ]
+  },
+  {
+    "id": "upstairs",
+    "topic": "Nhà ở",
+    "word": "upstairs",
+    "ipa": "/ʌpˈsteəz/",
+    "pos": "Trạng từ, tính từ",
+    "meaning": "ở hoặc lên tầng trên.",
+    "example": "My bedroom is upstairs.",
+    "translation": "Phòng ngủ của tôi ở tầng trên.",
+    "collocation": "go upstairs",
+    "collocationMeaning": "đi lên tầng trên",
+    "examples": [
+      {
+        "en": "My bedroom is upstairs.",
+        "vi": "Phòng ngủ của tôi ở tầng trên."
+      },
+      {
+        "en": "I'll go upstairs and get my phone.",
+        "vi": "Tôi sẽ lên tầng trên lấy điện thoại."
+      },
+      {
+        "en": "The upstairs bathroom is small.",
+        "vi": "Phòng tắm ở tầng trên khá nhỏ."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go upstairs",
+        "vi": "đi lên tầng trên"
+      },
+      {
+        "en": "run upstairs",
+        "vi": "chạy lên tầng trên"
+      },
+      {
+        "en": "an upstairs bedroom",
+        "vi": "phòng ngủ ở tầng trên"
+      },
+      {
+        "en": "an upstairs window",
+        "vi": "cửa sổ tầng trên"
+      },
+      {
+        "en": "an upstairs bathroom",
+        "vi": "phòng tắm tầng trên"
+      }
+    ]
+  },
+  {
+    "id": "downstairs",
+    "topic": "Nhà ở",
+    "word": "downstairs",
+    "ipa": "/ˌdaʊnˈsteəz/",
+    "pos": "Trạng từ",
+    "meaning": "ở hoặc xuống tầng dưới.",
+    "example": "Dad is downstairs making breakfast.",
+    "translation": "Bố đang ở tầng dưới chuẩn bị bữa sáng.",
+    "collocation": "go downstairs",
+    "collocationMeaning": "đi xuống tầng dưới",
+    "examples": [
+      {
+        "en": "Dad is downstairs making breakfast.",
+        "vi": "Bố đang ở tầng dưới chuẩn bị bữa sáng."
+      },
+      {
+        "en": "Come downstairs for dinner.",
+        "vi": "Xuống tầng dưới ăn tối đi."
+      },
+      {
+        "en": "I'll wait downstairs.",
+        "vi": "Tôi sẽ đợi ở tầng dưới."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go downstairs",
+        "vi": "đi xuống tầng dưới"
+      },
+      {
+        "en": "come downstairs",
+        "vi": "đi xuống tầng dưới (về phía người nói)"
+      },
+      {
+        "en": "run downstairs",
+        "vi": "chạy xuống tầng dưới"
+      },
+      {
+        "en": "wait downstairs",
+        "vi": "đợi ở tầng dưới"
+      },
+      {
+        "en": "live downstairs",
+        "vi": "sống ở tầng dưới"
+      }
+    ]
+  },
+  {
+    "id": "cooker",
+    "topic": "Nấu ăn",
+    "word": "cooker",
+    "ipa": "/ˈkʊk.ə(r)/",
+    "pos": "Danh từ",
+    "meaning": "bếp nấu (Anh–Anh); nồi nấu trong các từ ghép.",
+    "example": "We have a gas cooker in the kitchen.",
+    "translation": "Chúng tôi có một bếp gas trong nhà bếp.",
+    "collocation": "a gas cooker",
+    "collocationMeaning": "bếp gas",
+    "examples": [
+      {
+        "en": "We have a gas cooker in the kitchen.",
+        "vi": "Chúng tôi có một bếp gas trong nhà bếp."
+      },
+      {
+        "en": "Switch off the cooker after cooking.",
+        "vi": "Hãy tắt bếp sau khi nấu ăn."
+      },
+      {
+        "en": "My mother uses a rice cooker every day.",
+        "vi": "Mẹ tôi dùng nồi cơm điện mỗi ngày."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a gas cooker",
+        "vi": "bếp gas"
+      },
+      {
+        "en": "an electric cooker",
+        "vi": "bếp điện"
+      },
+      {
+        "en": "a rice cooker",
+        "vi": "nồi cơm điện"
+      },
+      {
+        "en": "a pressure cooker",
+        "vi": "nồi áp suất"
+      },
+      {
+        "en": "switch off the cooker",
+        "vi": "tắt bếp"
+      }
+    ]
   }
 ]
