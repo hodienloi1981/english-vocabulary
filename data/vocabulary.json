@@ -8158,5 +8158,4997 @@
         "vi": "tắt bếp"
       }
     ]
+  },
+  {
+    "id": "get-ready",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "get ready",
+    "ipa": "/ɡet ˈredi/",
+    "pos": "Cụm động từ",
+    "meaning": "chuẩn bị, sửa soạn.",
+    "example": "I get ready for work at seven.",
+    "translation": "Tôi sửa soạn đi làm lúc bảy giờ.",
+    "collocation": "get ready for work",
+    "collocationMeaning": "chuẩn bị đi làm",
+    "examples": [
+      {
+        "en": "I get ready for work at seven.",
+        "vi": "Tôi sửa soạn đi làm lúc bảy giờ."
+      },
+      {
+        "en": "Please get ready to leave.",
+        "vi": "Hãy chuẩn bị ra ngoài nhé."
+      },
+      {
+        "en": "The children get ready for bed at nine.",
+        "vi": "Bọn trẻ chuẩn bị đi ngủ lúc chín giờ."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "get ready for work",
+        "vi": "chuẩn bị đi làm"
+      }
+    ]
+  },
+  {
+    "id": "check",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "check",
+    "ipa": "/tʃek/",
+    "pos": "Động từ",
+    "meaning": "kiểm tra, xem lại.",
+    "example": "I check the weather before I leave.",
+    "translation": "Tôi xem thời tiết trước khi ra ngoài.",
+    "collocation": "check the weather",
+    "collocationMeaning": "kiểm tra thời tiết",
+    "examples": [
+      {
+        "en": "I check the weather before I leave.",
+        "vi": "Tôi xem thời tiết trước khi ra ngoài."
+      },
+      {
+        "en": "Please check your bag for your keys.",
+        "vi": "Bạn kiểm tra xem chìa khóa có trong túi không nhé."
+      },
+      {
+        "en": "Can you check that the door is locked?",
+        "vi": "Bạn kiểm tra xem cửa đã khóa chưa nhé?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "check the weather",
+        "vi": "kiểm tra thời tiết"
+      }
+    ]
+  },
+  {
+    "id": "look-for",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "look for",
+    "ipa": "/lʊk fɔː/",
+    "pos": "Cụm động từ",
+    "meaning": "tìm, tìm kiếm.",
+    "example": "I look for my keys every morning.",
+    "translation": "Sáng nào tôi cũng đi tìm chìa khóa.",
+    "collocation": "look for your keys",
+    "collocationMeaning": "tìm chìa khóa của bạn",
+    "examples": [
+      {
+        "en": "I look for my keys every morning.",
+        "vi": "Sáng nào tôi cũng đi tìm chìa khóa."
+      },
+      {
+        "en": "Let's look for a place to eat.",
+        "vi": "Mình tìm chỗ ăn nhé."
+      },
+      {
+        "en": "I need to look for my glasses.",
+        "vi": "Tôi cần tìm kính của mình."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "look for your keys",
+        "vi": "tìm chìa khóa của bạn"
+      }
+    ]
+  },
+  {
+    "id": "wait",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "wait",
+    "ipa": "/weɪt/",
+    "pos": "Động từ",
+    "meaning": "đợi, chờ.",
+    "example": "I wait for the bus near my house.",
+    "translation": "Tôi đợi xe buýt gần nhà.",
+    "collocation": "wait for the bus",
+    "collocationMeaning": "đợi xe buýt",
+    "examples": [
+      {
+        "en": "I wait for the bus near my house.",
+        "vi": "Tôi đợi xe buýt gần nhà."
+      },
+      {
+        "en": "Can you wait here for me?",
+        "vi": "Bạn đợi tôi ở đây được không?"
+      },
+      {
+        "en": "We wait until everyone is ready.",
+        "vi": "Chúng tôi chờ đến khi mọi người sẵn sàng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "wait for the bus",
+        "vi": "đợi xe buýt"
+      }
+    ]
+  },
+  {
+    "id": "put-on",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "put on",
+    "ipa": "/pʊt ɒn/",
+    "pos": "Cụm động từ",
+    "meaning": "mặc, đội hoặc đeo đồ lên người.",
+    "example": "Put on your coat. It's cold outside.",
+    "translation": "Mặc áo khoác vào nhé. Ngoài trời lạnh.",
+    "collocation": "put on a coat",
+    "collocationMeaning": "mặc áo khoác",
+    "examples": [
+      {
+        "en": "Put on your coat. It's cold outside.",
+        "vi": "Mặc áo khoác vào nhé. Ngoài trời lạnh."
+      },
+      {
+        "en": "I put on my glasses to read.",
+        "vi": "Tôi đeo kính để đọc."
+      },
+      {
+        "en": "I put on my shoes by the door.",
+        "vi": "Tôi mang giày ở chỗ cửa ra vào."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "put on a coat",
+        "vi": "mặc áo khoác"
+      }
+    ]
+  },
+  {
+    "id": "take-off",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "take off",
+    "ipa": "/teɪk ɒf/",
+    "pos": "Cụm động từ",
+    "meaning": "cởi, tháo đồ đang mặc hoặc đeo.",
+    "example": "Please take off your shoes at the door.",
+    "translation": "Vui lòng cởi giày ở cửa.",
+    "collocation": "take off your shoes",
+    "collocationMeaning": "cởi giày",
+    "examples": [
+      {
+        "en": "Please take off your shoes at the door.",
+        "vi": "Vui lòng cởi giày ở cửa."
+      },
+      {
+        "en": "I take off my coat when I get home.",
+        "vi": "Tôi cởi áo khoác khi về nhà."
+      },
+      {
+        "en": "You can take off your hat now.",
+        "vi": "Bây giờ bạn có thể bỏ mũ ra rồi."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take off your shoes",
+        "vi": "cởi giày"
+      }
+    ]
+  },
+  {
+    "id": "wear",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "wear",
+    "ipa": "/weə/",
+    "pos": "Động từ",
+    "meaning": "mặc, mang, đeo; nói về thứ đang ở trên người.",
+    "example": "I wear glasses at work.",
+    "translation": "Tôi đeo kính khi làm việc.",
+    "collocation": "wear glasses",
+    "collocationMeaning": "đeo kính",
+    "examples": [
+      {
+        "en": "I wear glasses at work.",
+        "vi": "Tôi đeo kính khi làm việc."
+      },
+      {
+        "en": "Do you wear a uniform at school?",
+        "vi": "Bạn có mặc đồng phục ở trường không?"
+      },
+      {
+        "en": "I wear trainers when I walk to work.",
+        "vi": "Tôi mang giày thể thao khi đi bộ đến chỗ làm."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "wear glasses",
+        "vi": "đeo kính"
+      }
+    ]
+  },
+  {
+    "id": "carry",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "carry",
+    "ipa": "/ˈkæri/",
+    "pos": "Động từ",
+    "meaning": "cầm, xách, mang theo.",
+    "example": "I carry a bottle of water in my bag.",
+    "translation": "Tôi mang một chai nước trong túi.",
+    "collocation": "carry a bag",
+    "collocationMeaning": "mang túi",
+    "examples": [
+      {
+        "en": "I carry a bottle of water in my bag.",
+        "vi": "Tôi mang một chai nước trong túi."
+      },
+      {
+        "en": "Can you carry this box for me?",
+        "vi": "Bạn bê hộ tôi cái hộp này được không?"
+      },
+      {
+        "en": "I don't carry much cash.",
+        "vi": "Tôi không mang theo nhiều tiền mặt."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "carry a bag",
+        "vi": "mang túi"
+      }
+    ]
+  },
+  {
+    "id": "bring",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "bring",
+    "ipa": "/brɪŋ/",
+    "pos": "Động từ",
+    "meaning": "mang hoặc đưa đến chỗ người nói hay nơi được nhắc tới.",
+    "example": "Can you bring me a glass of water?",
+    "translation": "Bạn mang cho tôi một ly nước được không?",
+    "collocation": "bring a bottle of water",
+    "collocationMeaning": "mang theo một chai nước",
+    "examples": [
+      {
+        "en": "Can you bring me a glass of water?",
+        "vi": "Bạn mang cho tôi một ly nước được không?"
+      },
+      {
+        "en": "Please bring your notebook to class.",
+        "vi": "Hãy mang vở đến lớp nhé."
+      },
+      {
+        "en": "I always bring an umbrella when it rains.",
+        "vi": "Tôi luôn mang ô khi trời mưa."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "bring a bottle of water",
+        "vi": "mang theo một chai nước"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-hungry",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "hungry",
+    "ipa": "/ˈhʌŋɡri/",
+    "pos": "Tính từ",
+    "meaning": "đói, muốn ăn.",
+    "example": "I'm hungry after my walk.",
+    "translation": "Tôi thấy đói sau khi đi bộ.",
+    "collocation": "feel hungry",
+    "collocationMeaning": "cảm thấy đói",
+    "examples": [
+      {
+        "en": "I'm hungry after my walk.",
+        "vi": "Tôi thấy đói sau khi đi bộ."
+      },
+      {
+        "en": "Are you hungry, or do you just want a drink?",
+        "vi": "Bạn đói hay chỉ muốn uống gì đó?"
+      },
+      {
+        "en": "We usually get hungry around noon.",
+        "vi": "Chúng tôi thường thấy đói vào khoảng giữa trưa."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "feel hungry",
+        "vi": "cảm thấy đói"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-thirsty",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "thirsty",
+    "ipa": "/ˈθɜːsti/",
+    "pos": "Tính từ",
+    "meaning": "khát nước, muốn uống.",
+    "example": "I get thirsty after exercise.",
+    "translation": "Tôi thấy khát sau khi tập thể dục.",
+    "collocation": "get thirsty",
+    "collocationMeaning": "cảm thấy khát nước",
+    "examples": [
+      {
+        "en": "I get thirsty after exercise.",
+        "vi": "Tôi thấy khát sau khi tập thể dục."
+      },
+      {
+        "en": "If you're thirsty, there's water in the fridge.",
+        "vi": "Nếu bạn khát, có nước trong tủ lạnh."
+      },
+      {
+        "en": "It was hot, so we were all thirsty.",
+        "vi": "Trời nóng nên ai cũng khát."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "get thirsty",
+        "vi": "cảm thấy khát nước"
+      }
+    ]
+  },
+  {
+    "id": "snack",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "snack",
+    "ipa": "/snæk/",
+    "pos": "Danh từ",
+    "meaning": "món ăn nhẹ hoặc bữa ăn nhỏ giữa các bữa chính.",
+    "example": "I have a snack at four.",
+    "translation": "Tôi ăn nhẹ lúc bốn giờ.",
+    "collocation": "have a snack",
+    "collocationMeaning": "ăn nhẹ",
+    "examples": [
+      {
+        "en": "I have a snack at four.",
+        "vi": "Tôi ăn nhẹ lúc bốn giờ."
+      },
+      {
+        "en": "Do you want a snack before dinner?",
+        "vi": "Bạn muốn ăn nhẹ trước bữa tối không?"
+      },
+      {
+        "en": "I take a small snack to work.",
+        "vi": "Tôi mang một món ăn nhẹ đến chỗ làm."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "have a snack",
+        "vi": "ăn nhẹ"
+      }
+    ]
+  },
+  {
+    "id": "meal",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "meal",
+    "ipa": "/miːl/",
+    "pos": "Danh từ",
+    "meaning": "bữa ăn; đồ ăn dùng trong một bữa.",
+    "example": "Breakfast is my first meal of the day.",
+    "translation": "Bữa sáng là bữa ăn đầu tiên trong ngày của tôi.",
+    "collocation": "the main meal",
+    "collocationMeaning": "bữa ăn chính",
+    "examples": [
+      {
+        "en": "Breakfast is my first meal of the day.",
+        "vi": "Bữa sáng là bữa ăn đầu tiên trong ngày của tôi."
+      },
+      {
+        "en": "We share a meal every Sunday.",
+        "vi": "Chúng tôi ăn cùng nhau mỗi Chủ nhật."
+      },
+      {
+        "en": "That was a lovely meal. Thank you!",
+        "vi": "Bữa ăn ngon quá. Cảm ơn nhé!"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the main meal",
+        "vi": "bữa ăn chính"
+      }
+    ]
+  },
+  {
+    "id": "drink",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "drink",
+    "ipa": "/drɪŋk/",
+    "pos": "Danh từ",
+    "meaning": "đồ uống; một ly hoặc phần đồ uống.",
+    "example": "Would you like a drink with your lunch?",
+    "translation": "Bạn muốn uống gì cùng bữa trưa không?",
+    "collocation": "have a drink",
+    "collocationMeaning": "uống một thức uống",
+    "examples": [
+      {
+        "en": "Would you like a drink with your lunch?",
+        "vi": "Bạn muốn uống gì cùng bữa trưa không?"
+      },
+      {
+        "en": "I need a cold drink after my walk.",
+        "vi": "Tôi muốn một ly nước mát sau khi đi bộ."
+      },
+      {
+        "en": "Your drink is on the table.",
+        "vi": "Đồ uống của bạn ở trên bàn."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "have a drink",
+        "vi": "uống một thức uống"
+      }
+    ]
+  },
+  {
+    "id": "put-away",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "put away",
+    "ipa": "/pʊt əˈweɪ/",
+    "pos": "Cụm động từ",
+    "meaning": "cất đồ vào chỗ của nó.",
+    "example": "I put away the clean dishes.",
+    "translation": "Tôi cất bát đĩa đã rửa sạch.",
+    "collocation": "put away the dishes",
+    "collocationMeaning": "cất bát đĩa",
+    "examples": [
+      {
+        "en": "I put away the clean dishes.",
+        "vi": "Tôi cất bát đĩa đã rửa sạch."
+      },
+      {
+        "en": "Please put away your books before dinner.",
+        "vi": "Hãy cất sách trước bữa tối nhé."
+      },
+      {
+        "en": "Can we put away the coats now?",
+        "vi": "Mình cất áo khoác bây giờ được không?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "put away the dishes",
+        "vi": "cất bát đĩa"
+      }
+    ]
+  },
+  {
+    "id": "turn-off",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "turn off",
+    "ipa": "/tɜːn ɒf/",
+    "pos": "Cụm động từ",
+    "meaning": "tắt thiết bị, đèn hoặc nguồn cấp.",
+    "example": "Please turn off the lights before you leave.",
+    "translation": "Vui lòng tắt đèn trước khi ra ngoài.",
+    "collocation": "turn off the lights",
+    "collocationMeaning": "tắt đèn",
+    "examples": [
+      {
+        "en": "Please turn off the lights before you leave.",
+        "vi": "Vui lòng tắt đèn trước khi ra ngoài."
+      },
+      {
+        "en": "I turn off the TV at ten.",
+        "vi": "Tôi tắt tivi lúc mười giờ."
+      },
+      {
+        "en": "Can you turn off the fan?",
+        "vi": "Bạn tắt quạt giúp tôi được không?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "turn off the lights",
+        "vi": "tắt đèn"
+      }
+    ]
+  },
+  {
+    "id": "throw-away",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "throw away",
+    "ipa": "/θrəʊ əˈweɪ/",
+    "pos": "Cụm động từ",
+    "meaning": "vứt bỏ thứ không cần nữa.",
+    "example": "Don't throw away that box. I need it.",
+    "translation": "Đừng vứt cái hộp đó. Tôi còn cần.",
+    "collocation": "throw away rubbish",
+    "collocationMeaning": "vứt rác",
+    "examples": [
+      {
+        "en": "Don't throw away that box. I need it.",
+        "vi": "Đừng vứt cái hộp đó. Tôi còn cần."
+      },
+      {
+        "en": "I throw away old receipts once a week.",
+        "vi": "Tôi vứt biên lai cũ mỗi tuần một lần."
+      },
+      {
+        "en": "Can I throw away this empty bottle?",
+        "vi": "Tôi vứt chai rỗng này được không?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "throw away rubbish",
+        "vi": "vứt rác"
+      }
+    ]
+  },
+  {
+    "id": "take-a-break",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "take a break",
+    "ipa": "/teɪk ə breɪk/",
+    "pos": "Cụm động từ",
+    "meaning": "nghỉ một lát giữa lúc làm việc.",
+    "example": "Let's take a break after this lesson.",
+    "translation": "Mình nghỉ một lát sau bài học này nhé.",
+    "collocation": "take a short break",
+    "collocationMeaning": "nghỉ giải lao một lát",
+    "examples": [
+      {
+        "en": "Let's take a break after this lesson.",
+        "vi": "Mình nghỉ một lát sau bài học này nhé."
+      },
+      {
+        "en": "I take a break at ten every morning.",
+        "vi": "Tôi nghỉ giải lao lúc mười giờ mỗi sáng."
+      },
+      {
+        "en": "You can take a break when you're tired.",
+        "vi": "Bạn có thể nghỉ một lát khi thấy mệt."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take a short break",
+        "vi": "nghỉ giải lao một lát"
+      }
+    ]
+  },
+  {
+    "id": "daily",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "daily",
+    "ipa": "/ˈdeɪli/",
+    "pos": "Tính từ",
+    "meaning": "hằng ngày, diễn ra mỗi ngày.",
+    "example": "I take a daily walk after lunch.",
+    "translation": "Tôi đi bộ hằng ngày sau bữa trưa.",
+    "collocation": "daily routine",
+    "collocationMeaning": "sinh hoạt hằng ngày",
+    "examples": [
+      {
+        "en": "I take a daily walk after lunch.",
+        "vi": "Tôi đi bộ hằng ngày sau bữa trưa."
+      },
+      {
+        "en": "Reading is part of my daily routine.",
+        "vi": "Đọc sách là một phần trong sinh hoạt hằng ngày của tôi."
+      },
+      {
+        "en": "We have a daily meeting at nine.",
+        "vi": "Chúng tôi họp hằng ngày lúc chín giờ."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "daily routine",
+        "vi": "sinh hoạt hằng ngày"
+      }
+    ]
+  },
+  {
+    "id": "habit",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "habit",
+    "ipa": "/ˈhæbɪt/",
+    "pos": "Danh từ",
+    "meaning": "thói quen, việc thường làm lặp đi lặp lại.",
+    "example": "I have a habit of checking my phone at breakfast.",
+    "translation": "Tôi có thói quen xem điện thoại lúc ăn sáng.",
+    "collocation": "a good habit",
+    "collocationMeaning": "thói quen tốt",
+    "examples": [
+      {
+        "en": "I have a habit of checking my phone at breakfast.",
+        "vi": "Tôi có thói quen xem điện thoại lúc ăn sáng."
+      },
+      {
+        "en": "Drinking water after a walk is a good habit.",
+        "vi": "Uống nước sau khi đi bộ là một thói quen tốt."
+      },
+      {
+        "en": "I'm trying to change this habit.",
+        "vi": "Tôi đang cố thay đổi thói quen này."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a good habit",
+        "vi": "thói quen tốt"
+      }
+    ]
+  },
+  {
+    "id": "diary",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "diary",
+    "ipa": "/ˈdaɪəri/",
+    "pos": "Danh từ",
+    "meaning": "nhật ký; trong Anh–Anh còn là sổ ghi lịch hẹn.",
+    "example": "I write in my diary before bed.",
+    "translation": "Tôi viết nhật ký trước khi ngủ.",
+    "collocation": "keep a diary",
+    "collocationMeaning": "viết nhật ký",
+    "examples": [
+      {
+        "en": "I write in my diary before bed.",
+        "vi": "Tôi viết nhật ký trước khi ngủ."
+      },
+      {
+        "en": "I keep a diary of my days at college.",
+        "vi": "Tôi viết nhật ký về những ngày học ở trường cao đẳng."
+      },
+      {
+        "en": "Let's check my diary for Friday.",
+        "vi": "Để xem sổ lịch hẹn của tôi vào thứ Sáu nhé."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "keep a diary",
+        "vi": "viết nhật ký"
+      }
+    ]
+  },
+  {
+    "id": "arrange",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "arrange",
+    "ipa": "/əˈreɪndʒ/",
+    "pos": "Động từ",
+    "meaning": "sắp xếp, thu xếp để một việc diễn ra.",
+    "example": "Can we arrange a time to meet?",
+    "translation": "Mình thu xếp giờ gặp nhau được không?",
+    "collocation": "arrange a meeting",
+    "collocationMeaning": "sắp xếp cuộc họp",
+    "examples": [
+      {
+        "en": "Can we arrange a time to meet?",
+        "vi": "Mình thu xếp giờ gặp nhau được không?"
+      },
+      {
+        "en": "I'll arrange a taxi for tomorrow morning.",
+        "vi": "Tôi sẽ sắp xếp xe taxi cho sáng mai."
+      },
+      {
+        "en": "They arrange a family lunch every month.",
+        "vi": "Họ thu xếp một bữa trưa gia đình mỗi tháng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "arrange a meeting",
+        "vi": "sắp xếp cuộc họp"
+      }
+    ]
+  },
+  {
+    "id": "available",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "available",
+    "ipa": "/əˈveɪləbl/",
+    "pos": "Tính từ",
+    "meaning": "có sẵn; rảnh hoặc có thể tham gia.",
+    "example": "Are you available after six?",
+    "translation": "Bạn có rảnh sau sáu giờ không?",
+    "collocation": "available for work",
+    "collocationMeaning": "sẵn sàng làm việc",
+    "examples": [
+      {
+        "en": "Are you available after six?",
+        "vi": "Bạn có rảnh sau sáu giờ không?"
+      },
+      {
+        "en": "Is this book available at the library?",
+        "vi": "Thư viện có sẵn cuốn sách này không?"
+      },
+      {
+        "en": "There are two seats available.",
+        "vi": "Còn hai chỗ trống."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "available for work",
+        "vi": "sẵn sàng làm việc"
+      }
+    ]
+  },
+  {
+    "id": "fix",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "fix",
+    "ipa": "/fɪks/",
+    "pos": "Động từ",
+    "meaning": "sửa đồ hỏng; khắc phục một vấn đề.",
+    "example": "Can you fix my bike?",
+    "translation": "Bạn sửa xe đạp giúp tôi được không?",
+    "collocation": "fix a bike",
+    "collocationMeaning": "sửa xe đạp",
+    "examples": [
+      {
+        "en": "Can you fix my bike?",
+        "vi": "Bạn sửa xe đạp giúp tôi được không?"
+      },
+      {
+        "en": "I need to fix the kitchen light.",
+        "vi": "Tôi cần sửa đèn bếp."
+      },
+      {
+        "en": "It's a small problem. We can fix it today.",
+        "vi": "Đó là vấn đề nhỏ. Hôm nay mình có thể xử lý được."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fix a bike",
+        "vi": "sửa xe đạp"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-collect",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "collect",
+    "ipa": "/kəˈlekt/",
+    "pos": "Động từ",
+    "meaning": "đến lấy hoặc đón; gom nhiều thứ lại.",
+    "example": "I collect the children from school at four.",
+    "translation": "Tôi đón các con ở trường lúc bốn giờ.",
+    "collocation": "collect the children from school",
+    "collocationMeaning": "đón các con từ trường",
+    "examples": [
+      {
+        "en": "I collect the children from school at four.",
+        "vi": "Tôi đón các con ở trường lúc bốn giờ."
+      },
+      {
+        "en": "Can you collect my parcel today?",
+        "vi": "Hôm nay bạn đi lấy bưu kiện giúp tôi được không?"
+      },
+      {
+        "en": "We collect old clothes for the school sale.",
+        "vi": "Chúng tôi gom quần áo cũ cho buổi bán đồ của trường."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "collect the children from school",
+        "vi": "đón các con từ trường"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-borrow",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "borrow",
+    "ipa": "/ˈbɒrəʊ/",
+    "pos": "Động từ",
+    "meaning": "mượn đồ hoặc vay tiền, có ý sẽ trả lại.",
+    "example": "Can I borrow your pen?",
+    "translation": "Cho tôi mượn bút được không?",
+    "collocation": "borrow a book",
+    "collocationMeaning": "mượn sách",
+    "examples": [
+      {
+        "en": "Can I borrow your pen?",
+        "vi": "Cho tôi mượn bút được không?"
+      },
+      {
+        "en": "I borrow books from the library.",
+        "vi": "Tôi mượn sách từ thư viện."
+      },
+      {
+        "en": "Do you need to borrow some money?",
+        "vi": "Bạn có cần vay ít tiền không?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "borrow a book",
+        "vi": "mượn sách"
+      }
+    ]
+  },
+  {
+    "id": "lend",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "lend",
+    "ipa": "/lend/",
+    "pos": "Động từ",
+    "meaning": "cho mượn đồ hoặc cho vay tiền.",
+    "example": "Can you lend me your bike?",
+    "translation": "Bạn cho tôi mượn xe đạp được không?",
+    "collocation": "lend someone money",
+    "collocationMeaning": "cho ai đó mượn tiền",
+    "examples": [
+      {
+        "en": "Can you lend me your bike?",
+        "vi": "Bạn cho tôi mượn xe đạp được không?"
+      },
+      {
+        "en": "I can lend you a jacket for the trip.",
+        "vi": "Tôi có thể cho bạn mượn áo khoác đi chuyến này."
+      },
+      {
+        "en": "Banks lend money to people.",
+        "vi": "Ngân hàng cho người dân vay tiền."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "lend someone money",
+        "vi": "cho ai đó mượn tiền"
+      }
+    ]
+  },
+  {
+    "id": "choice",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "choice",
+    "ipa": "/tʃɔɪs/",
+    "pos": "Danh từ",
+    "meaning": "sự lựa chọn; phương án có thể chọn.",
+    "example": "It's your choice: tea or coffee.",
+    "translation": "Bạn chọn nhé: trà hay cà phê.",
+    "collocation": "make a choice",
+    "collocationMeaning": "đưa ra lựa chọn",
+    "examples": [
+      {
+        "en": "It's your choice: tea or coffee.",
+        "vi": "Bạn chọn nhé: trà hay cà phê."
+      },
+      {
+        "en": "We have a choice of two buses.",
+        "vi": "Chúng tôi có thể chọn một trong hai chuyến xe buýt."
+      },
+      {
+        "en": "The blue shirt was a good choice.",
+        "vi": "Chọn áo sơ mi xanh là hợp lý."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "make a choice",
+        "vi": "đưa ra lựa chọn"
+      }
+    ]
+  },
+  {
+    "id": "comfortable",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "comfortable",
+    "ipa": "/ˈkʌmftəbl/",
+    "pos": "Tính từ",
+    "meaning": "thoải mái, dễ chịu về thể chất hoặc tâm lý.",
+    "example": "These shoes are comfortable.",
+    "translation": "Đôi giày này mang rất thoải mái.",
+    "collocation": "comfortable shoes",
+    "collocationMeaning": "giày thoải mái",
+    "examples": [
+      {
+        "en": "These shoes are comfortable.",
+        "vi": "Đôi giày này mang rất thoải mái."
+      },
+      {
+        "en": "Is that chair comfortable?",
+        "vi": "Ghế đó ngồi có thoải mái không?"
+      },
+      {
+        "en": "I feel comfortable talking with her.",
+        "vi": "Tôi thấy thoải mái khi nói chuyện với cô ấy."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "comfortable shoes",
+        "vi": "giày thoải mái"
+      }
+    ]
+  },
+  {
+    "id": "crowded",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "crowded",
+    "ipa": "/ˈkraʊdɪd/",
+    "pos": "Tính từ",
+    "meaning": "đông người, chen chúc.",
+    "example": "The bus is crowded in the morning.",
+    "translation": "Xe buýt đông vào buổi sáng.",
+    "collocation": "a crowded bus",
+    "collocationMeaning": "xe buýt đông đúc",
+    "examples": [
+      {
+        "en": "The bus is crowded in the morning.",
+        "vi": "Xe buýt đông vào buổi sáng."
+      },
+      {
+        "en": "Let's eat somewhere less crowded.",
+        "vi": "Mình ăn ở chỗ bớt đông hơn nhé."
+      },
+      {
+        "en": "The shop gets crowded on Sundays.",
+        "vi": "Cửa hàng đông vào Chủ nhật."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a crowded bus",
+        "vi": "xe buýt đông đúc"
+      }
+    ]
+  },
+  {
+    "id": "avoid",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "avoid",
+    "ipa": "/əˈvɔɪd/",
+    "pos": "Động từ",
+    "meaning": "tránh người, vật, nơi hoặc việc nào đó.",
+    "example": "I avoid that road at five.",
+    "translation": "Tôi tránh con đường đó lúc năm giờ.",
+    "collocation": "avoid heavy traffic",
+    "collocationMeaning": "tránh giao thông đông đúc",
+    "examples": [
+      {
+        "en": "I avoid that road at five.",
+        "vi": "Tôi tránh con đường đó lúc năm giờ."
+      },
+      {
+        "en": "We walk to work to avoid the traffic.",
+        "vi": "Chúng tôi đi bộ đi làm để tránh kẹt xe."
+      },
+      {
+        "en": "Try to avoid using your phone at dinner.",
+        "vi": "Cố gắng tránh dùng điện thoại trong bữa tối."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "avoid heavy traffic",
+        "vi": "tránh giao thông đông đúc"
+      }
+    ]
+  },
+  {
+    "id": "instead",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "instead",
+    "ipa": "/ɪnˈsted/",
+    "pos": "Trạng từ",
+    "meaning": "thay vào đó; dùng instead of để nói ‘thay vì’.",
+    "example": "The café was closed, so we ate at home instead.",
+    "translation": "Quán đóng cửa, nên chúng tôi ăn ở nhà thay vào đó.",
+    "collocation": "instead of coffee",
+    "collocationMeaning": "thay vì cà phê",
+    "examples": [
+      {
+        "en": "The café was closed, so we ate at home instead.",
+        "vi": "Quán đóng cửa, nên chúng tôi ăn ở nhà thay vào đó."
+      },
+      {
+        "en": "Let's walk instead of taking the bus.",
+        "vi": "Mình đi bộ thay vì đi xe buýt nhé."
+      },
+      {
+        "en": "I don't want tea. Can I have water instead?",
+        "vi": "Tôi không muốn uống trà. Cho tôi nước lọc thay nhé?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "instead of coffee",
+        "vi": "thay vì cà phê"
+      }
+    ]
+  },
+  {
+    "id": "ordinary",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "ordinary",
+    "ipa": "/ˈɔːdənri/",
+    "pos": "Tính từ",
+    "meaning": "bình thường, không có gì đặc biệt.",
+    "example": "It was an ordinary Sunday at home.",
+    "translation": "Đó là một ngày Chủ nhật bình thường ở nhà.",
+    "collocation": "an ordinary day",
+    "collocationMeaning": "một ngày bình thường",
+    "examples": [
+      {
+        "en": "It was an ordinary Sunday at home.",
+        "vi": "Đó là một ngày Chủ nhật bình thường ở nhà."
+      },
+      {
+        "en": "We wore ordinary clothes, not uniforms.",
+        "vi": "Chúng tôi mặc quần áo bình thường, không mặc đồng phục."
+      },
+      {
+        "en": "It's an ordinary bag, but I use it every day.",
+        "vi": "Đó là một chiếc túi bình thường, nhưng ngày nào tôi cũng dùng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an ordinary day",
+        "vi": "một ngày bình thường"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-invite",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "invite",
+    "ipa": "/ɪnˈvaɪt/",
+    "pos": "Động từ",
+    "meaning": "mời ai đến hoặc tham gia.",
+    "example": "Let's invite Mai to dinner.",
+    "translation": "Mình mời Mai đến ăn tối nhé.",
+    "collocation": "invite someone to dinner",
+    "collocationMeaning": "mời ai đó ăn tối",
+    "examples": [
+      {
+        "en": "Let's invite Mai to dinner.",
+        "vi": "Mình mời Mai đến ăn tối nhé."
+      },
+      {
+        "en": "Who should we invite to the party?",
+        "vi": "Mình nên mời ai đến bữa tiệc?"
+      },
+      {
+        "en": "They invite us over every month.",
+        "vi": "Tháng nào họ cũng mời chúng tôi đến nhà chơi."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "invite someone to dinner",
+        "vi": "mời ai đó ăn tối"
+      }
+    ]
+  },
+  {
+    "id": "accept",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "accept",
+    "ipa": "/əkˈsept/",
+    "pos": "Động từ",
+    "meaning": "đồng ý nhận một đề nghị, món quà hoặc lời mời.",
+    "example": "Did you accept the invitation?",
+    "translation": "Bạn đã nhận lời mời chưa?",
+    "collocation": "accept an invitation",
+    "collocationMeaning": "chấp nhận lời mời",
+    "examples": [
+      {
+        "en": "Did you accept the invitation?",
+        "vi": "Bạn đã nhận lời mời chưa?"
+      },
+      {
+        "en": "I can't accept this gift.",
+        "vi": "Tôi không thể nhận món quà này."
+      },
+      {
+        "en": "She will accept their offer of help.",
+        "vi": "Cô ấy sẽ nhận lời giúp đỡ của họ."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "accept an invitation",
+        "vi": "chấp nhận lời mời"
+      }
+    ]
+  },
+  {
+    "id": "offer",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "offer",
+    "ipa": "/ˈɒfə/",
+    "pos": "Động từ",
+    "meaning": "đề nghị giúp hoặc ngỏ ý đưa thứ gì cho ai.",
+    "example": "I always offer guests a cup of tea.",
+    "translation": "Tôi luôn mời khách một tách trà.",
+    "collocation": "offer someone a drink",
+    "collocationMeaning": "mời ai đó uống nước",
+    "examples": [
+      {
+        "en": "I always offer guests a cup of tea.",
+        "vi": "Tôi luôn mời khách một tách trà."
+      },
+      {
+        "en": "They offer to drive me home.",
+        "vi": "Họ ngỏ ý chở tôi về nhà."
+      },
+      {
+        "en": "We offer help when our neighbours need it.",
+        "vi": "Chúng tôi đề nghị giúp khi hàng xóm cần."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "offer someone a drink",
+        "vi": "mời ai đó uống nước"
+      }
+    ]
+  },
+  {
+    "id": "allow",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "allow",
+    "ipa": "/əˈlaʊ/",
+    "pos": "Động từ",
+    "meaning": "cho phép; để ai làm gì.",
+    "example": "They don't allow dogs in this café.",
+    "translation": "Quán cà phê này không cho mang chó vào.",
+    "collocation": "allow someone to enter",
+    "collocationMeaning": "cho phép ai đó vào",
+    "examples": [
+      {
+        "en": "They don't allow dogs in this café.",
+        "vi": "Quán cà phê này không cho mang chó vào."
+      },
+      {
+        "en": "Does the school allow students to use phones in class?",
+        "vi": "Trường có cho học sinh dùng điện thoại trong lớp không?"
+      },
+      {
+        "en": "My parents allow me to stay up late on Saturdays.",
+        "vi": "Bố mẹ cho tôi thức khuya vào thứ Bảy."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "allow someone to enter",
+        "vi": "cho phép ai đó vào"
+      }
+    ]
+  },
+  {
+    "id": "necessary",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "necessary",
+    "ipa": "/ˈnesəsəri/",
+    "pos": "Tính từ",
+    "meaning": "cần, cần thiết.",
+    "example": "Is it necessary to book a table?",
+    "translation": "Có cần đặt bàn trước không?",
+    "collocation": "if necessary",
+    "collocationMeaning": "nếu cần thiết",
+    "examples": [
+      {
+        "en": "Is it necessary to book a table?",
+        "vi": "Có cần đặt bàn trước không?"
+      },
+      {
+        "en": "A coat isn't necessary today. It's warm.",
+        "vi": "Hôm nay không cần áo khoác. Trời ấm."
+      },
+      {
+        "en": "Bring a bag if necessary.",
+        "vi": "Nếu cần thì mang theo túi."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "if necessary",
+        "vi": "nếu cần thiết"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-towel",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "towel",
+    "ipa": "/ˈtaʊəl/",
+    "pos": "Danh từ",
+    "meaning": "Khăn dùng để lau khô người hoặc đồ vật.",
+    "example": "I need a clean towel after my shower.",
+    "translation": "Mình cần một chiếc khăn sạch sau khi tắm.",
+    "collocation": "a clean towel",
+    "collocationMeaning": "khăn sạch",
+    "examples": [
+      {
+        "en": "I need a clean towel after my shower.",
+        "vi": "Mình cần một chiếc khăn sạch sau khi tắm."
+      },
+      {
+        "en": "Dry your hands with this towel.",
+        "vi": "Lau khô tay bằng chiếc khăn này nhé."
+      },
+      {
+        "en": "Please hang the wet towel by the window.",
+        "vi": "Treo chiếc khăn ướt cạnh cửa sổ nhé."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a clean towel",
+        "vi": "khăn sạch"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-dry",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "dry",
+    "ipa": "/draɪ/",
+    "pos": "Động từ",
+    "meaning": "Lau hoặc làm cho khô; tự khô.",
+    "example": "Please dry your hands before you touch the books.",
+    "translation": "Lau khô tay trước khi chạm vào sách nhé.",
+    "collocation": "dry your hands",
+    "collocationMeaning": "lau khô tay",
+    "examples": [
+      {
+        "en": "Please dry your hands before you touch the books.",
+        "vi": "Lau khô tay trước khi chạm vào sách nhé."
+      },
+      {
+        "en": "I dry the cups with a clean cloth.",
+        "vi": "Mình lau khô cốc bằng một miếng vải sạch."
+      },
+      {
+        "en": "These clothes dry quickly in the sun.",
+        "vi": "Những bộ quần áo này khô nhanh dưới nắng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "dry your hands",
+        "vi": "lau khô tay"
+      }
+    ]
+  },
+  {
+    "id": "soap",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "soap",
+    "ipa": "/səʊp/",
+    "pos": "Danh từ",
+    "meaning": "Xà phòng dùng để rửa tay, tắm hoặc làm sạch.",
+    "example": "Wash your hands with soap before lunch.",
+    "translation": "Rửa tay bằng xà phòng trước bữa trưa nhé.",
+    "collocation": "wash with soap",
+    "collocationMeaning": "rửa bằng xà phòng",
+    "examples": [
+      {
+        "en": "Wash your hands with soap before lunch.",
+        "vi": "Rửa tay bằng xà phòng trước bữa trưa nhé."
+      },
+      {
+        "en": "There is no soap by the sink.",
+        "vi": "Không có xà phòng cạnh bồn rửa."
+      },
+      {
+        "en": "I bought a bar of soap this morning.",
+        "vi": "Mình mua một bánh xà phòng sáng nay."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "wash with soap",
+        "vi": "rửa bằng xà phòng"
+      }
+    ]
+  },
+  {
+    "id": "lock",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "lock",
+    "ipa": "/lɒk/",
+    "pos": "Động từ",
+    "meaning": "Khóa, cài khóa để cửa hoặc đồ vật không mở được.",
+    "example": "I always lock the door before bed.",
+    "translation": "Mình luôn khóa cửa trước khi đi ngủ.",
+    "collocation": "lock the door",
+    "collocationMeaning": "khóa cửa",
+    "examples": [
+      {
+        "en": "I always lock the door before bed.",
+        "vi": "Mình luôn khóa cửa trước khi đi ngủ."
+      },
+      {
+        "en": "Did you lock your bike outside?",
+        "vi": "Bạn đã khóa xe đạp ở ngoài chưa?"
+      },
+      {
+        "en": "Please lock the gate when you leave.",
+        "vi": "Khi ra về, nhớ khóa cổng nhé."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "lock the door",
+        "vi": "khóa cửa"
+      }
+    ]
+  },
+  {
+    "id": "schedule",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "schedule",
+    "ipa": "/ˈʃedjuːl/",
+    "pos": "Danh từ",
+    "meaning": "Lịch trình; lịch làm việc hoặc sinh hoạt đã sắp xếp theo thời gian.",
+    "example": "My work schedule is different this week.",
+    "translation": "Lịch làm việc của mình tuần này khác mọi khi.",
+    "collocation": "a work schedule",
+    "collocationMeaning": "lịch làm việc",
+    "examples": [
+      {
+        "en": "My work schedule is different this week.",
+        "vi": "Lịch làm việc của mình tuần này khác mọi khi."
+      },
+      {
+        "en": "I put my English class on my schedule.",
+        "vi": "Mình thêm lớp tiếng Anh vào lịch của mình."
+      },
+      {
+        "en": "Can you check tomorrow’s schedule for me?",
+        "vi": "Bạn xem giúp mình lịch ngày mai được không?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a work schedule",
+        "vi": "lịch làm việc"
+      }
+    ]
+  },
+  {
+    "id": "remove",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "remove",
+    "ipa": "/rɪˈmuːv/",
+    "pos": "Động từ",
+    "meaning": "Lấy ra, gỡ bỏ; cởi bỏ; làm mất vết bẩn.",
+    "example": "Please remove your shoes at the door.",
+    "translation": "Vui lòng cởi giày ở cửa.",
+    "collocation": "remove your shoes",
+    "collocationMeaning": "cởi giày",
+    "examples": [
+      {
+        "en": "Please remove your shoes at the door.",
+        "vi": "Vui lòng cởi giày ở cửa."
+      },
+      {
+        "en": "I removed the label from the jar.",
+        "vi": "Mình đã gỡ nhãn khỏi lọ."
+      },
+      {
+        "en": "This soap can remove the mark from your shirt.",
+        "vi": "Xà phòng này có thể làm sạch vết trên áo bạn."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "remove your shoes",
+        "vi": "cởi giày"
+      }
+    ]
+  },
+  {
+    "id": "replace",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "replace",
+    "ipa": "/rɪˈpleɪs/",
+    "pos": "Động từ",
+    "meaning": "Thay một vật bằng vật khác, thường vì vật cũ hết hoặc hỏng.",
+    "example": "Can you replace the battery in the clock?",
+    "translation": "Bạn thay pin đồng hồ giúp mình được không?",
+    "collocation": "replace a battery",
+    "collocationMeaning": "thay pin",
+    "examples": [
+      {
+        "en": "Can you replace the battery in the clock?",
+        "vi": "Bạn thay pin đồng hồ giúp mình được không?"
+      },
+      {
+        "en": "We need to replace this broken chair.",
+        "vi": "Chúng ta cần thay chiếc ghế hỏng này."
+      },
+      {
+        "en": "I replaced the old light bulb with a new one.",
+        "vi": "Mình đã thay bóng đèn cũ bằng bóng mới."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "replace a battery",
+        "vi": "thay pin"
+      }
+    ]
+  },
+  {
+    "id": "rubbish",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "rubbish",
+    "ipa": "/ˈrʌbɪʃ/",
+    "pos": "Danh từ không đếm được",
+    "meaning": "Rác, đồ bỏ đi. Cách nói thông dụng trong Anh–Anh.",
+    "example": "Please take the rubbish out after dinner.",
+    "translation": "Ăn tối xong mang rác ra ngoài nhé.",
+    "collocation": "take out the rubbish",
+    "collocationMeaning": "đem rác đi đổ",
+    "examples": [
+      {
+        "en": "Please take the rubbish out after dinner.",
+        "vi": "Ăn tối xong mang rác ra ngoài nhé."
+      },
+      {
+        "en": "There is a lot of rubbish on this street.",
+        "vi": "Con đường này có nhiều rác."
+      },
+      {
+        "en": "Put the rubbish in the bin, not on the floor.",
+        "vi": "Bỏ rác vào thùng, đừng vứt xuống sàn."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "take out the rubbish",
+        "vi": "đem rác đi đổ"
+      }
+    ]
+  },
+  {
+    "id": "recycle",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "recycle",
+    "ipa": "/ˌriːˈsaɪkl/",
+    "pos": "Động từ",
+    "meaning": "Tái chế: xử lý vật liệu đã qua sử dụng để tạo vật liệu hoặc sản phẩm mới.",
+    "example": "We recycle paper and glass at home.",
+    "translation": "Nhà mình phân loại giấy và thủy tinh để tái chế.",
+    "collocation": "recycle paper",
+    "collocationMeaning": "tái chế giấy",
+    "examples": [
+      {
+        "en": "We recycle paper and glass at home.",
+        "vi": "Nhà mình phân loại giấy và thủy tinh để tái chế."
+      },
+      {
+        "en": "Can we recycle these bottles here?",
+        "vi": "Ở đây có nhận những chai này để tái chế không?"
+      },
+      {
+        "en": "My school recycles old paper every week.",
+        "vi": "Trường mình thu gom giấy cũ để tái chế mỗi tuần."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "recycle paper",
+        "vi": "tái chế giấy"
+      }
+    ]
+  },
+  {
+    "id": "organize",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "organize",
+    "ipa": "/ˈɔːɡənaɪz/",
+    "pos": "Động từ",
+    "meaning": "Sắp xếp có trật tự; tổ chức hoặc lên kế hoạch.",
+    "example": "I organize my clothes by colour.",
+    "translation": "Mình xếp quần áo theo màu.",
+    "collocation": "organize your clothes",
+    "collocationMeaning": "sắp xếp quần áo",
+    "examples": [
+      {
+        "en": "I organize my clothes by colour.",
+        "vi": "Mình xếp quần áo theo màu."
+      },
+      {
+        "en": "Let’s organize the kitchen drawers this weekend.",
+        "vi": "Cuối tuần này mình sắp xếp các ngăn kéo trong bếp nhé."
+      },
+      {
+        "en": "My sister organized a family dinner.",
+        "vi": "Chị mình đã tổ chức một bữa tối gia đình."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "organize your clothes",
+        "vi": "sắp xếp quần áo"
+      }
+    ]
+  },
+  {
+    "id": "repair",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "repair",
+    "ipa": "/rɪˈpeə/",
+    "pos": "Động từ",
+    "meaning": "Sửa đồ bị hỏng hoặc hư hại.",
+    "example": "Can you repair this chair?",
+    "translation": "Bạn sửa chiếc ghế này được không?",
+    "collocation": "repair a chair",
+    "collocationMeaning": "sửa ghế",
+    "examples": [
+      {
+        "en": "Can you repair this chair?",
+        "vi": "Bạn sửa chiếc ghế này được không?"
+      },
+      {
+        "en": "My dad repaired the kitchen tap.",
+        "vi": "Bố mình đã sửa vòi nước trong bếp."
+      },
+      {
+        "en": "I need to repair a hole in my bag.",
+        "vi": "Mình cần vá một lỗ thủng trên túi."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "repair a chair",
+        "vi": "sửa ghế"
+      }
+    ]
+  },
+  {
+    "id": "empty",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "empty",
+    "ipa": "/ˈempti/",
+    "pos": "Tính từ",
+    "meaning": "Trống, không có gì bên trong; không có người.",
+    "example": "The milk bottle is empty.",
+    "translation": "Chai sữa đã hết.",
+    "collocation": "an empty bottle",
+    "collocationMeaning": "chai rỗng",
+    "examples": [
+      {
+        "en": "The milk bottle is empty.",
+        "vi": "Chai sữa đã hết."
+      },
+      {
+        "en": "Put the onions in the empty drawer.",
+        "vi": "Hãy bỏ hành vào ngăn kéo còn trống."
+      },
+      {
+        "en": "The kitchen was empty when I got home.",
+        "vi": "Không có ai trong bếp khi mình về nhà."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "an empty bottle",
+        "vi": "chai rỗng"
+      }
+    ]
+  },
+  {
+    "id": "cover",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "cover",
+    "ipa": "/ˈkʌvə/",
+    "pos": "Động từ",
+    "meaning": "Che, phủ hoặc đậy lên.",
+    "example": "Cover the bowl with a plate.",
+    "translation": "Lấy một chiếc đĩa đậy bát lại.",
+    "collocation": "cover the bowl",
+    "collocationMeaning": "đậy bát",
+    "examples": [
+      {
+        "en": "Cover the bowl with a plate.",
+        "vi": "Lấy một chiếc đĩa đậy bát lại."
+      },
+      {
+        "en": "We covered the sofa with an old sheet.",
+        "vi": "Chúng mình phủ một tấm ga cũ lên ghế sofa."
+      },
+      {
+        "en": "Cover your mouth when you cough.",
+        "vi": "Che miệng khi ho."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "cover the bowl",
+        "vi": "đậy bát"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-boil",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "boil",
+    "ipa": "/bɔɪl/",
+    "pos": "Động từ",
+    "meaning": "Sôi; đun sôi; luộc.",
+    "example": "Boil some water for tea.",
+    "translation": "Đun sôi một ít nước để pha trà.",
+    "collocation": "boil water",
+    "collocationMeaning": "đun sôi nước",
+    "examples": [
+      {
+        "en": "Boil some water for tea.",
+        "vi": "Đun sôi một ít nước để pha trà."
+      },
+      {
+        "en": "The water is boiling now.",
+        "vi": "Nước đang sôi rồi."
+      },
+      {
+        "en": "I usually boil two eggs for breakfast.",
+        "vi": "Mình thường luộc hai quả trứng cho bữa sáng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "boil water",
+        "vi": "đun sôi nước"
+      }
+    ]
+  },
+  {
+    "id": "heat",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "heat",
+    "ipa": "/hiːt/",
+    "pos": "Động từ",
+    "meaning": "Làm nóng, hâm nóng.",
+    "example": "Heat the soup before dinner.",
+    "translation": "Hâm nóng súp trước bữa tối.",
+    "collocation": "heat the soup",
+    "collocationMeaning": "hâm nóng súp",
+    "examples": [
+      {
+        "en": "Heat the soup before dinner.",
+        "vi": "Hâm nóng súp trước bữa tối."
+      },
+      {
+        "en": "Heat a little oil in the pan.",
+        "vi": "Làm nóng một ít dầu trong chảo."
+      },
+      {
+        "en": "We heated the milk for the children.",
+        "vi": "Chúng mình hâm sữa cho bọn trẻ."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "heat the soup",
+        "vi": "hâm nóng súp"
+      }
+    ]
+  },
+  {
+    "id": "fresh",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "fresh",
+    "ipa": "/freʃ/",
+    "pos": "Tính từ",
+    "meaning": "Tươi; mới làm, mới lấy về hoặc mới thay.",
+    "example": "We bought fresh fish this morning.",
+    "translation": "Sáng nay chúng mình mua cá tươi.",
+    "collocation": "fresh fish",
+    "collocationMeaning": "cá tươi",
+    "examples": [
+      {
+        "en": "We bought fresh fish this morning.",
+        "vi": "Sáng nay chúng mình mua cá tươi."
+      },
+      {
+        "en": "I had a slice of fresh bread for breakfast.",
+        "vi": "Mình ăn một lát bánh mì mới làm vào bữa sáng."
+      },
+      {
+        "en": "Can you put fresh sheets on the bed?",
+        "vi": "Bạn thay ga giường sạch giúp mình được không?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fresh fish",
+        "vi": "cá tươi"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-serve",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "serve",
+    "ipa": "/sɜːv/",
+    "pos": "Động từ",
+    "meaning": "Dọn món, mang đồ ăn thức uống ra; phục vụ khách.",
+    "example": "We serve dinner at seven.",
+    "translation": "Nhà mình dọn bữa tối lúc bảy giờ.",
+    "collocation": "serve dinner",
+    "collocationMeaning": "dọn bữa tối",
+    "examples": [
+      {
+        "en": "We serve dinner at seven.",
+        "vi": "Nhà mình dọn bữa tối lúc bảy giờ."
+      },
+      {
+        "en": "Serve the soup with bread.",
+        "vi": "Dọn súp ăn kèm bánh mì."
+      },
+      {
+        "en": "My brother served tea to our guests.",
+        "vi": "Anh mình mang trà ra mời khách."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "serve dinner",
+        "vi": "dọn bữa tối"
+      }
+    ]
+  },
+  {
+    "id": "taste",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "taste",
+    "ipa": "/teɪst/",
+    "pos": "Động từ",
+    "meaning": "Nếm; cảm nhận được vị; có vị.",
+    "example": "Please taste the soup before you add salt.",
+    "translation": "Nếm súp trước khi thêm muối nhé.",
+    "collocation": "taste the soup",
+    "collocationMeaning": "nếm súp",
+    "examples": [
+      {
+        "en": "Please taste the soup before you add salt.",
+        "vi": "Nếm súp trước khi thêm muối nhé."
+      },
+      {
+        "en": "I can taste lemon in this tea.",
+        "vi": "Mình nhận ra vị chanh trong trà này."
+      },
+      {
+        "en": "The rice tastes good.",
+        "vi": "Cơm ăn ngon."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "taste the soup",
+        "vi": "nếm súp"
+      }
+    ]
+  },
+  {
+    "id": "lift",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "lift",
+    "ipa": "/lɪft/",
+    "pos": "Động từ",
+    "meaning": "nâng, nhấc lên.",
+    "example": "Can you lift this box?",
+    "translation": "Anh có thể nhấc chiếc hộp này lên không?",
+    "collocation": "lift a heavy box",
+    "collocationMeaning": "nhấc một chiếc hộp nặng",
+    "examples": [
+      {
+        "en": "Can you lift this box?",
+        "vi": "Anh có thể nhấc chiếc hộp này lên không?"
+      },
+      {
+        "en": "She lifted the bag onto the table.",
+        "vi": "Cô ấy nhấc túi lên bàn."
+      },
+      {
+        "en": "I can't lift this heavy chair alone.",
+        "vi": "Tôi không thể tự nhấc chiếc ghế nặng này."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "lift a heavy box",
+        "vi": "nhấc một chiếc hộp nặng"
+      }
+    ]
+  },
+  {
+    "id": "hold",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "hold",
+    "ipa": "/həʊld/",
+    "pos": "Động từ",
+    "meaning": "cầm, nắm, giữ.",
+    "example": "Please hold my bag for a minute.",
+    "translation": "Vui lòng giữ túi giúp tôi một phút.",
+    "collocation": "hold a bag",
+    "collocationMeaning": "cầm túi",
+    "examples": [
+      {
+        "en": "Please hold my bag for a minute.",
+        "vi": "Vui lòng giữ túi giúp tôi một phút."
+      },
+      {
+        "en": "She is holding a cup of tea.",
+        "vi": "Cô ấy đang cầm một tách trà."
+      },
+      {
+        "en": "Hold my hand when we cross the road.",
+        "vi": "Hãy nắm tay tôi khi chúng ta qua đường."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "hold a bag",
+        "vi": "cầm túi"
+      }
+    ]
+  },
+  {
+    "id": "drop",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "drop",
+    "ipa": "/drɒp/",
+    "pos": "Động từ",
+    "meaning": "làm rơi; giảm xuống.",
+    "example": "I dropped my keys on the floor.",
+    "translation": "Tôi làm rơi chìa khóa xuống sàn.",
+    "collocation": "drop your keys",
+    "collocationMeaning": "làm rơi chìa khóa",
+    "examples": [
+      {
+        "en": "I dropped my keys on the floor.",
+        "vi": "Tôi làm rơi chìa khóa xuống sàn."
+      },
+      {
+        "en": "Be careful not to drop your phone.",
+        "vi": "Cẩn thận đừng làm rơi điện thoại."
+      },
+      {
+        "en": "The temperature dropped last night.",
+        "vi": "Nhiệt độ đã giảm xuống tối qua."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "drop your keys",
+        "vi": "làm rơi chìa khóa"
+      }
+    ]
+  },
+  {
+    "id": "push",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "push",
+    "ipa": "/pʊʃ/",
+    "pos": "Động từ",
+    "meaning": "đẩy; ấn, nhấn.",
+    "example": "Push the door to open it.",
+    "translation": "Đẩy cửa để mở.",
+    "collocation": "push the door",
+    "collocationMeaning": "đẩy cửa",
+    "examples": [
+      {
+        "en": "Push the door to open it.",
+        "vi": "Đẩy cửa để mở."
+      },
+      {
+        "en": "He pushed the trolley around the shop.",
+        "vi": "Anh ấy đẩy xe hàng quanh cửa hàng."
+      },
+      {
+        "en": "Push this button to start the machine.",
+        "vi": "Nhấn nút này để khởi động máy."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "push the door",
+        "vi": "đẩy cửa"
+      }
+    ]
+  },
+  {
+    "id": "pull",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "pull",
+    "ipa": "/pʊl/",
+    "pos": "Động từ",
+    "meaning": "kéo, lôi về phía mình hoặc theo một hướng.",
+    "example": "Pull the door towards you.",
+    "translation": "Kéo cửa về phía mình.",
+    "collocation": "pull the door",
+    "collocationMeaning": "kéo cửa",
+    "examples": [
+      {
+        "en": "Pull the door towards you.",
+        "vi": "Kéo cửa về phía mình."
+      },
+      {
+        "en": "She pulled the chair closer to the table.",
+        "vi": "Cô ấy kéo ghế lại gần bàn."
+      },
+      {
+        "en": "I pulled a suitcase behind me.",
+        "vi": "Tôi kéo chiếc va-li phía sau mình."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "pull the door",
+        "vi": "kéo cửa"
+      }
+    ]
+  },
+  {
+    "id": "feed",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "feed",
+    "ipa": "/fiːd/",
+    "pos": "Động từ",
+    "meaning": "cho ăn, cung cấp thức ăn.",
+    "example": "I feed my cat every morning.",
+    "translation": "Tôi cho mèo ăn mỗi sáng.",
+    "collocation": "feed the cat",
+    "collocationMeaning": "cho mèo ăn",
+    "examples": [
+      {
+        "en": "I feed my cat every morning.",
+        "vi": "Tôi cho mèo ăn mỗi sáng."
+      },
+      {
+        "en": "She feeds the baby before bed.",
+        "vi": "Cô ấy cho em bé ăn trước khi ngủ."
+      },
+      {
+        "en": "Don't forget to feed the fish.",
+        "vi": "Đừng quên cho cá ăn."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "feed the cat",
+        "vi": "cho mèo ăn"
+      }
+    ]
+  },
+  {
+    "id": "shake",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "shake",
+    "ipa": "/ʃeɪk/",
+    "pos": "Động từ",
+    "meaning": "lắc; rung; bắt tay.",
+    "example": "Shake the bottle before you drink it.",
+    "translation": "Lắc chai trước khi uống.",
+    "collocation": "shake the bottle",
+    "collocationMeaning": "lắc chai",
+    "examples": [
+      {
+        "en": "Shake the bottle before you drink it.",
+        "vi": "Lắc chai trước khi uống."
+      },
+      {
+        "en": "He shook his head and said no.",
+        "vi": "Anh ấy lắc đầu và nói không."
+      },
+      {
+        "en": "We shook hands when we met.",
+        "vi": "Chúng tôi bắt tay khi gặp nhau."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "shake the bottle",
+        "vi": "lắc chai"
+      }
+    ]
+  },
+  {
+    "id": "manage",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "manage",
+    "ipa": "/ˈmænɪdʒ/",
+    "pos": "Động từ",
+    "meaning": "quản lý, xoay xở; làm được việc gì dù có khó khăn.",
+    "example": "I try to manage my time well.",
+    "translation": "Tôi cố gắng quản lý thời gian thật tốt.",
+    "collocation": "manage your time",
+    "collocationMeaning": "quản lý thời gian",
+    "examples": [
+      {
+        "en": "I try to manage my time well.",
+        "vi": "Tôi cố gắng quản lý thời gian thật tốt."
+      },
+      {
+        "en": "She manages the family's money.",
+        "vi": "Cô ấy quản lý tiền bạc của gia đình."
+      },
+      {
+        "en": "I managed to finish my work before dinner.",
+        "vi": "Tôi đã xoay xở hoàn thành công việc trước bữa tối."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "manage your time",
+        "vi": "quản lý thời gian"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-rest",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "rest",
+    "ipa": "/rest/",
+    "pos": "Động từ",
+    "meaning": "nghỉ ngơi, thư giãn để lấy lại sức.",
+    "example": "I usually rest after lunch.",
+    "translation": "Tôi thường nghỉ ngơi sau bữa trưa.",
+    "collocation": "rest after lunch",
+    "collocationMeaning": "nghỉ ngơi sau bữa trưa",
+    "examples": [
+      {
+        "en": "I usually rest after lunch.",
+        "vi": "Tôi thường nghỉ ngơi sau bữa trưa."
+      },
+      {
+        "en": "You should rest for a few minutes.",
+        "vi": "Bạn nên nghỉ ngơi vài phút."
+      },
+      {
+        "en": "She rested on the sofa after work.",
+        "vi": "Cô ấy nghỉ ngơi trên ghế sofa sau giờ làm."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "rest after lunch",
+        "vi": "nghỉ ngơi sau bữa trưa"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-save",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "save",
+    "ipa": "/seɪv/",
+    "pos": "Động từ",
+    "meaning": "tiết kiệm tiền/thời gian; để dành.",
+    "example": "I save some money every month.",
+    "translation": "Tôi tiết kiệm một ít tiền mỗi tháng.",
+    "collocation": "save money",
+    "collocationMeaning": "tiết kiệm tiền",
+    "examples": [
+      {
+        "en": "I save some money every month.",
+        "vi": "Tôi tiết kiệm một ít tiền mỗi tháng."
+      },
+      {
+        "en": "This washing machine saves water.",
+        "vi": "Máy giặt này tiết kiệm nước."
+      },
+      {
+        "en": "We can save time by shopping online.",
+        "vi": "Chúng ta có thể tiết kiệm thời gian bằng cách mua sắm trực tuyến."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "save money",
+        "vi": "tiết kiệm tiền"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-careful",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "careful",
+    "ipa": "/ˈkeə.fəl/",
+    "pos": "Tính từ",
+    "meaning": "cẩn thận, thận trọng.",
+    "example": "Be careful with the hot soup.",
+    "translation": "Hãy cẩn thận với bát súp nóng.",
+    "collocation": "be careful with something",
+    "collocationMeaning": "cẩn thận với vật gì",
+    "examples": [
+      {
+        "en": "Be careful with the hot soup.",
+        "vi": "Hãy cẩn thận với bát súp nóng."
+      },
+      {
+        "en": "My dad is a careful driver.",
+        "vi": "Bố tôi là người lái xe cẩn thận."
+      },
+      {
+        "en": "Be careful not to drop your phone.",
+        "vi": "Hãy cẩn thận để không làm rơi điện thoại."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "be careful with something",
+        "vi": "cẩn thận với vật gì"
+      }
+    ]
+  },
+  {
+    "id": "bright",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "bright",
+    "ipa": "/braɪt/",
+    "pos": "Tính từ",
+    "meaning": "sáng, rực rỡ; thông minh.",
+    "example": "Our kitchen is very bright.",
+    "translation": "Nhà bếp của chúng tôi rất sáng.",
+    "collocation": "a bright room",
+    "collocationMeaning": "căn phòng sáng",
+    "examples": [
+      {
+        "en": "Our kitchen is very bright.",
+        "vi": "Nhà bếp của chúng tôi rất sáng."
+      },
+      {
+        "en": "She likes bright colours.",
+        "vi": "Cô ấy thích những màu rực rỡ."
+      },
+      {
+        "en": "He is a bright child.",
+        "vi": "Cậu bé rất thông minh."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a bright room",
+        "vi": "căn phòng sáng"
+      }
+    ]
+  },
+  {
+    "id": "broken",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "broken",
+    "ipa": "/ˈbrəʊ.kən/",
+    "pos": "Tính từ",
+    "meaning": "bị hỏng; bị vỡ, gãy.",
+    "example": "My washing machine is broken.",
+    "translation": "Máy giặt của tôi bị hỏng.",
+    "collocation": "a broken washing machine",
+    "collocationMeaning": "máy giặt hỏng",
+    "examples": [
+      {
+        "en": "My washing machine is broken.",
+        "vi": "Máy giặt của tôi bị hỏng."
+      },
+      {
+        "en": "Don't touch the broken glass.",
+        "vi": "Đừng chạm vào mảnh kính vỡ."
+      },
+      {
+        "en": "We need to fix the broken chair.",
+        "vi": "Chúng tôi cần sửa chiếc ghế bị hỏng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a broken washing machine",
+        "vi": "máy giặt hỏng"
+      }
+    ]
+  },
+  {
+    "id": "clear",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "clear",
+    "ipa": "/klɪə/",
+    "pos": "Tính từ",
+    "meaning": "rõ ràng, dễ hiểu; trong suốt, trong trẻo.",
+    "example": "The instructions are clear.",
+    "translation": "Các hướng dẫn rất rõ ràng.",
+    "collocation": "clear instructions",
+    "collocationMeaning": "hướng dẫn rõ ràng",
+    "examples": [
+      {
+        "en": "The instructions are clear.",
+        "vi": "Các hướng dẫn rất rõ ràng."
+      },
+      {
+        "en": "The water in this bottle is clear.",
+        "vi": "Nước trong chai này trong suốt."
+      },
+      {
+        "en": "Is the picture clear enough?",
+        "vi": "Hình ảnh có đủ rõ không?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "clear instructions",
+        "vi": "hướng dẫn rõ ràng"
+      }
+    ]
+  },
+  {
+    "id": "continue",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "continue",
+    "ipa": "/kənˈtɪn.juː/",
+    "pos": "Động từ",
+    "meaning": "tiếp tục, duy trì việc đang làm.",
+    "example": "Let's continue after lunch.",
+    "translation": "Chúng ta hãy tiếp tục sau bữa trưa.",
+    "collocation": "continue working",
+    "collocationMeaning": "tiếp tục làm việc",
+    "examples": [
+      {
+        "en": "Let's continue after lunch.",
+        "vi": "Chúng ta hãy tiếp tục sau bữa trưa."
+      },
+      {
+        "en": "I want to continue learning English.",
+        "vi": "Tôi muốn tiếp tục học tiếng Anh."
+      },
+      {
+        "en": "Please continue reading.",
+        "vi": "Hãy tiếp tục đọc."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "continue working",
+        "vi": "tiếp tục làm việc"
+      }
+    ]
+  },
+  {
+    "id": "connect",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "connect",
+    "ipa": "/kəˈnekt/",
+    "pos": "Động từ",
+    "meaning": "kết nối, nối lại với nhau.",
+    "example": "Can you connect my phone to the Wi-Fi?",
+    "translation": "Bạn có thể kết nối điện thoại của tôi với Wi-Fi không?",
+    "collocation": "connect to Wi-Fi",
+    "collocationMeaning": "kết nối Wi-Fi",
+    "examples": [
+      {
+        "en": "Can you connect my phone to the Wi-Fi?",
+        "vi": "Bạn có thể kết nối điện thoại của tôi với Wi-Fi không?"
+      },
+      {
+        "en": "Connect the cable to the computer.",
+        "vi": "Hãy nối dây cáp vào máy tính."
+      },
+      {
+        "en": "This bridge connects two villages.",
+        "vi": "Cây cầu này nối liền hai ngôi làng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "connect to Wi-Fi",
+        "vi": "kết nối Wi-Fi"
+      }
+    ]
+  },
+  {
+    "id": "control",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "control",
+    "ipa": "/kənˈtrəʊl/",
+    "pos": "Động từ",
+    "meaning": "điều khiển, kiểm soát, kiềm chế.",
+    "example": "You can control the fan with your phone.",
+    "translation": "Bạn có thể điều khiển quạt bằng điện thoại.",
+    "collocation": "control the fan",
+    "collocationMeaning": "điều khiển quạt",
+    "examples": [
+      {
+        "en": "You can control the fan with your phone.",
+        "vi": "Bạn có thể điều khiển quạt bằng điện thoại."
+      },
+      {
+        "en": "I try to control my spending.",
+        "vi": "Tôi cố gắng kiểm soát việc chi tiêu."
+      },
+      {
+        "en": "He learns to control his anger.",
+        "vi": "Anh ấy học cách kiềm chế cơn giận."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "control the fan",
+        "vi": "điều khiển quạt"
+      }
+    ]
+  },
+  {
+    "id": "contain",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "contain",
+    "ipa": "/kənˈteɪn/",
+    "pos": "Động từ",
+    "meaning": "chứa, bao gồm thành phần bên trong.",
+    "example": "This bottle contains one litre of water.",
+    "translation": "Chai này chứa một lít nước.",
+    "collocation": "contain water",
+    "collocationMeaning": "chứa nước",
+    "examples": [
+      {
+        "en": "This bottle contains one litre of water.",
+        "vi": "Chai này chứa một lít nước."
+      },
+      {
+        "en": "Does this cake contain eggs?",
+        "vi": "Bánh này có chứa trứng không?"
+      },
+      {
+        "en": "These boxes contain old books.",
+        "vi": "Những chiếc hộp này chứa sách cũ."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "contain water",
+        "vi": "chứa nước"
+      }
+    ]
+  },
+  {
+    "id": "complain",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "complain",
+    "ipa": "/kəmˈpleɪn/",
+    "pos": "Động từ",
+    "meaning": "phàn nàn, khiếu nại.",
+    "example": "He often complains about the noise.",
+    "translation": "Anh ấy thường phàn nàn về tiếng ồn.",
+    "collocation": "complain about noise",
+    "collocationMeaning": "phàn nàn về tiếng ồn",
+    "examples": [
+      {
+        "en": "He often complains about the noise.",
+        "vi": "Anh ấy thường phàn nàn về tiếng ồn."
+      },
+      {
+        "en": "She wants to complain about the service.",
+        "vi": "Cô ấy muốn khiếu nại về dịch vụ."
+      },
+      {
+        "en": "Don't complain about every little thing.",
+        "vi": "Đừng phàn nàn về mọi chuyện nhỏ nhặt."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "complain about noise",
+        "vi": "phàn nàn về tiếng ồn"
+      }
+    ]
+  },
+  {
+    "id": "consider",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "consider",
+    "ipa": "/kənˈsɪd.ə/",
+    "pos": "Động từ",
+    "meaning": "cân nhắc, xem xét.",
+    "example": "We should consider a cheaper plan.",
+    "translation": "Chúng ta nên cân nhắc một phương án rẻ hơn.",
+    "collocation": "consider the cost",
+    "collocationMeaning": "cân nhắc chi phí",
+    "examples": [
+      {
+        "en": "We should consider a cheaper plan.",
+        "vi": "Chúng ta nên cân nhắc một phương án rẻ hơn."
+      },
+      {
+        "en": "I'm considering buying a new bike.",
+        "vi": "Tôi đang cân nhắc mua một chiếc xe đạp mới."
+      },
+      {
+        "en": "Please consider the cost before you buy it.",
+        "vi": "Hãy cân nhắc chi phí trước khi mua."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "consider the cost",
+        "vi": "cân nhắc chi phí"
+      }
+    ]
+  },
+  {
+    "id": "expect",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "expect",
+    "ipa": "/ɪkˈspekt/",
+    "pos": "Động từ",
+    "meaning": "mong đợi, dự kiến, cho rằng điều gì sẽ xảy ra.",
+    "example": "I expect to be home at six.",
+    "translation": "Tôi dự kiến sẽ về nhà lúc sáu giờ.",
+    "collocation": "expect to arrive",
+    "collocationMeaning": "dự kiến đến nơi",
+    "examples": [
+      {
+        "en": "I expect to be home at six.",
+        "vi": "Tôi dự kiến sẽ về nhà lúc sáu giờ."
+      },
+      {
+        "en": "We expect a visitor this afternoon.",
+        "vi": "Chúng tôi dự kiến có khách chiều nay."
+      },
+      {
+        "en": "What do you expect to happen?",
+        "vi": "Bạn nghĩ điều gì sẽ xảy ra?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "expect to arrive",
+        "vi": "dự kiến đến nơi"
+      }
+    ]
+  },
+  {
+    "id": "notice",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "notice",
+    "ipa": "/ˈnəʊ.tɪs/",
+    "pos": "Động từ",
+    "meaning": "để ý, nhận thấy, phát hiện.",
+    "example": "Did you notice the new clock?",
+    "translation": "Bạn có để ý chiếc đồng hồ mới không?",
+    "collocation": "notice a change",
+    "collocationMeaning": "nhận thấy sự thay đổi",
+    "examples": [
+      {
+        "en": "Did you notice the new clock?",
+        "vi": "Bạn có để ý chiếc đồng hồ mới không?"
+      },
+      {
+        "en": "I noticed a mistake in the message.",
+        "vi": "Tôi nhận thấy một lỗi trong tin nhắn."
+      },
+      {
+        "en": "She didn't notice me at the door.",
+        "vi": "Cô ấy không nhận thấy tôi ở cửa."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "notice a change",
+        "vi": "nhận thấy sự thay đổi"
+      }
+    ]
+  },
+  {
+    "id": "suggest",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "suggest",
+    "ipa": "/səˈdʒest/",
+    "pos": "Động từ",
+    "meaning": "đề nghị, gợi ý một ý tưởng hoặc phương án.",
+    "example": "I suggest taking a short walk.",
+    "translation": "Tôi đề nghị đi bộ một lát.",
+    "collocation": "suggest taking a walk",
+    "collocationMeaning": "gợi ý đi dạo",
+    "examples": [
+      {
+        "en": "I suggest taking a short walk.",
+        "vi": "Tôi đề nghị đi bộ một lát."
+      },
+      {
+        "en": "Can you suggest a good café?",
+        "vi": "Bạn có thể gợi ý một quán cà phê ngon không?"
+      },
+      {
+        "en": "She suggested that we eat at home.",
+        "vi": "Cô ấy đề nghị chúng tôi ăn ở nhà."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "suggest taking a walk",
+        "vi": "gợi ý đi dạo"
+      }
+    ]
+  },
+  {
+    "id": "promise",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "promise",
+    "ipa": "/ˈprɒm.ɪs/",
+    "pos": "Động từ",
+    "meaning": "hứa, cam kết sẽ làm điều gì.",
+    "example": "I promise to call you tonight.",
+    "translation": "Tôi hứa sẽ gọi cho bạn tối nay.",
+    "collocation": "promise to call",
+    "collocationMeaning": "hứa gọi điện",
+    "examples": [
+      {
+        "en": "I promise to call you tonight.",
+        "vi": "Tôi hứa sẽ gọi cho bạn tối nay."
+      },
+      {
+        "en": "Please promise not to be late.",
+        "vi": "Hãy hứa đừng đến muộn nhé."
+      },
+      {
+        "en": "He promised to wash the dishes.",
+        "vi": "Anh ấy hứa sẽ rửa bát."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "promise to call",
+        "vi": "hứa gọi điện"
+      }
+    ]
+  },
+  {
+    "id": "worry",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "worry",
+    "ipa": "/ˈwʌr.i/",
+    "pos": "Động từ",
+    "meaning": "lo lắng, bận tâm; làm ai lo lắng.",
+    "example": "Don't worry about dinner.",
+    "translation": "Đừng lo về bữa tối.",
+    "collocation": "worry about something",
+    "collocationMeaning": "lo lắng về điều gì",
+    "examples": [
+      {
+        "en": "Don't worry about dinner.",
+        "vi": "Đừng lo về bữa tối."
+      },
+      {
+        "en": "I sometimes worry about my work.",
+        "vi": "Đôi khi tôi lo lắng về công việc."
+      },
+      {
+        "en": "The loud noise worries my dog.",
+        "vi": "Tiếng ồn lớn làm chó của tôi lo lắng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "worry about something",
+        "vi": "lo lắng về điều gì"
+      }
+    ]
+  },
+  {
+    "id": "receive",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "receive",
+    "ipa": "/rɪˈsiːv/",
+    "pos": "Động từ",
+    "meaning": "nhận, tiếp nhận.",
+    "example": "I received a letter this morning.",
+    "translation": "Tôi nhận được một lá thư sáng nay.",
+    "collocation": "receive a letter",
+    "collocationMeaning": "nhận thư",
+    "examples": [
+      {
+        "en": "I received a letter this morning.",
+        "vi": "Tôi nhận được một lá thư sáng nay."
+      },
+      {
+        "en": "Did you receive my message?",
+        "vi": "Bạn đã nhận được tin nhắn của tôi chưa?"
+      },
+      {
+        "en": "We received a gift from our neighbour.",
+        "vi": "Chúng tôi nhận được một món quà từ hàng xóm."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "receive a letter",
+        "vi": "nhận thư"
+      }
+    ]
+  },
+  {
+    "id": "refuse",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "refuse",
+    "ipa": "/rɪˈfjuːz/",
+    "pos": "Động từ",
+    "meaning": "từ chối, không chấp nhận; không chịu làm.",
+    "example": "He refused the extra food.",
+    "translation": "Anh ấy từ chối phần thức ăn thêm.",
+    "collocation": "refuse an offer",
+    "collocationMeaning": "từ chối lời đề nghị",
+    "examples": [
+      {
+        "en": "He refused the extra food.",
+        "vi": "Anh ấy từ chối phần thức ăn thêm."
+      },
+      {
+        "en": "My little sister refuses to go to bed.",
+        "vi": "Em gái tôi không chịu đi ngủ."
+      },
+      {
+        "en": "She politely refused the invitation.",
+        "vi": "Cô ấy lịch sự từ chối lời mời."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "refuse an offer",
+        "vi": "từ chối lời đề nghị"
+      }
+    ]
+  },
+  {
+    "id": "recommend",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "recommend",
+    "ipa": "/ˌrek.əˈmend/",
+    "pos": "Động từ",
+    "meaning": "giới thiệu, đề xuất, khuyên dùng hoặc làm điều tốt.",
+    "example": "Can you recommend a good restaurant?",
+    "translation": "Bạn có thể giới thiệu một nhà hàng ngon không?",
+    "collocation": "recommend a restaurant",
+    "collocationMeaning": "giới thiệu nhà hàng",
+    "examples": [
+      {
+        "en": "Can you recommend a good restaurant?",
+        "vi": "Bạn có thể giới thiệu một nhà hàng ngon không?"
+      },
+      {
+        "en": "I recommend this book.",
+        "vi": "Tôi giới thiệu cuốn sách này."
+      },
+      {
+        "en": "My doctor recommended walking every day.",
+        "vi": "Bác sĩ khuyên tôi đi bộ mỗi ngày."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "recommend a restaurant",
+        "vi": "giới thiệu nhà hàng"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-reply",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "reply",
+    "ipa": "/rɪˈplaɪ/",
+    "pos": "Động từ",
+    "meaning": "trả lời, hồi đáp.",
+    "example": "Please reply to my email.",
+    "translation": "Vui lòng trả lời email của tôi.",
+    "collocation": "reply to an email",
+    "collocationMeaning": "trả lời email",
+    "examples": [
+      {
+        "en": "Please reply to my email.",
+        "vi": "Vui lòng trả lời email của tôi."
+      },
+      {
+        "en": "He replied with a smile.",
+        "vi": "Anh ấy đáp lại bằng một nụ cười."
+      },
+      {
+        "en": "I will reply after work.",
+        "vi": "Tôi sẽ trả lời sau giờ làm."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "reply to an email",
+        "vi": "trả lời email"
+      }
+    ]
+  },
+  {
+    "id": "mention",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "mention",
+    "ipa": "/ˈmen.ʃən/",
+    "pos": "Động từ",
+    "meaning": "đề cập, nhắc đến, nói qua về điều gì.",
+    "example": "Did she mention the meeting?",
+    "translation": "Cô ấy có nhắc đến cuộc họp không?",
+    "collocation": "mention a meeting",
+    "collocationMeaning": "đề cập cuộc họp",
+    "examples": [
+      {
+        "en": "Did she mention the meeting?",
+        "vi": "Cô ấy có nhắc đến cuộc họp không?"
+      },
+      {
+        "en": "He mentioned your name at lunch.",
+        "vi": "Anh ấy nhắc đến tên bạn trong bữa trưa."
+      },
+      {
+        "en": "Thanks for mentioning the problem.",
+        "vi": "Cảm ơn vì đã đề cập đến vấn đề."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "mention a meeting",
+        "vi": "đề cập cuộc họp"
+      }
+    ]
+  },
+  {
+    "id": "focus",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "focus",
+    "ipa": "/ˈfəʊ.kəs/",
+    "pos": "Động từ",
+    "meaning": "tập trung, chú tâm vào điều gì.",
+    "example": "I try to focus on my work.",
+    "translation": "Tôi cố gắng tập trung vào công việc.",
+    "collocation": "focus on your work",
+    "collocationMeaning": "tập trung vào công việc",
+    "examples": [
+      {
+        "en": "I try to focus on my work.",
+        "vi": "Tôi cố gắng tập trung vào công việc."
+      },
+      {
+        "en": "Please focus on this question.",
+        "vi": "Hãy tập trung vào câu hỏi này."
+      },
+      {
+        "en": "It's hard to focus when I'm tired.",
+        "vi": "Thật khó tập trung khi tôi mệt."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "focus on your work",
+        "vi": "tập trung vào công việc"
+      }
+    ]
+  },
+  {
+    "id": "attend",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "attend",
+    "ipa": "/əˈtend/",
+    "pos": "Động từ",
+    "meaning": "tham dự, có mặt tại lớp học, cuộc họp hoặc sự kiện.",
+    "example": "I attend an English class every week.",
+    "translation": "Tôi tham gia lớp tiếng Anh mỗi tuần.",
+    "collocation": "attend a class",
+    "collocationMeaning": "tham dự lớp học",
+    "examples": [
+      {
+        "en": "I attend an English class every week.",
+        "vi": "Tôi tham gia lớp tiếng Anh mỗi tuần."
+      },
+      {
+        "en": "She will attend the meeting tomorrow.",
+        "vi": "Cô ấy sẽ tham dự cuộc họp ngày mai."
+      },
+      {
+        "en": "Can you attend the event on Monday?",
+        "vi": "Bạn có thể tham dự sự kiện vào thứ Hai không?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "attend a class",
+        "vi": "tham dự lớp học"
+      }
+    ]
+  },
+  {
+    "id": "develop",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "develop",
+    "ipa": "/dɪˈvel.əp/",
+    "pos": "Động từ",
+    "meaning": "① Phát triển, cải thiện dần. ② Xây dựng, tạo ra thứ gì.",
+    "example": "I want to develop my English skills.",
+    "translation": "Tôi muốn phát triển kỹ năng tiếng Anh.",
+    "collocation": "develop English skills",
+    "collocationMeaning": "phát triển kỹ năng tiếng Anh",
+    "examples": [
+      {
+        "en": "I want to develop my English skills.",
+        "vi": "Tôi muốn phát triển kỹ năng tiếng Anh."
+      },
+      {
+        "en": "We need to develop a new plan.",
+        "vi": "Chúng ta cần xây dựng một kế hoạch mới."
+      },
+      {
+        "en": "Children develop new skills as they grow.",
+        "vi": "Trẻ em phát triển kỹ năng mới khi lớn lên."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "develop English skills",
+        "vi": "phát triển kỹ năng tiếng Anh"
+      }
+    ]
+  },
+  {
+    "id": "reduce",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "reduce",
+    "ipa": "/rɪˈdjuːs/",
+    "pos": "Động từ",
+    "meaning": "giảm, làm ít đi, cắt giảm.",
+    "example": "I want to reduce my screen time.",
+    "translation": "Tôi muốn giảm thời gian sử dụng màn hình.",
+    "collocation": "reduce screen time",
+    "collocationMeaning": "giảm thời gian dùng màn hình",
+    "examples": [
+      {
+        "en": "I want to reduce my screen time.",
+        "vi": "Tôi muốn giảm thời gian sử dụng màn hình."
+      },
+      {
+        "en": "Walking can help reduce stress.",
+        "vi": "Đi bộ có thể giúp giảm căng thẳng."
+      },
+      {
+        "en": "We should reduce the amount of sugar we eat.",
+        "vi": "Chúng ta nên giảm lượng đường tiêu thụ."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "reduce screen time",
+        "vi": "giảm thời gian dùng màn hình"
+      }
+    ]
+  },
+  {
+    "id": "solve",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "solve",
+    "ipa": "/sɒlv/",
+    "pos": "Động từ",
+    "meaning": "giải, giải quyết vấn đề hoặc tìm đáp án.",
+    "example": "Can you solve this maths problem?",
+    "translation": "Bạn có thể giải bài toán này không?",
+    "collocation": "solve a problem",
+    "collocationMeaning": "giải quyết vấn đề",
+    "examples": [
+      {
+        "en": "Can you solve this maths problem?",
+        "vi": "Bạn có thể giải bài toán này không?"
+      },
+      {
+        "en": "We work together to solve the problem.",
+        "vi": "Chúng tôi cùng nhau giải quyết vấn đề."
+      },
+      {
+        "en": "I need more time to solve this puzzle.",
+        "vi": "Tôi cần thêm thời gian để giải câu đố này."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "solve a problem",
+        "vi": "giải quyết vấn đề"
+      }
+    ]
+  },
+  {
+    "id": "review",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "review",
+    "ipa": "/rɪˈvjuː/",
+    "pos": "Động từ",
+    "meaning": "① Ôn lại, xem lại. ② Xem xét, đánh giá lại.",
+    "example": "I review my notes before class.",
+    "translation": "Tôi xem lại ghi chép trước giờ học.",
+    "collocation": "review your notes",
+    "collocationMeaning": "ôn lại ghi chú",
+    "examples": [
+      {
+        "en": "I review my notes before class.",
+        "vi": "Tôi xem lại ghi chép trước giờ học."
+      },
+      {
+        "en": "Let's review these ten words tonight.",
+        "vi": "Tối nay chúng ta hãy ôn lại mười từ này."
+      },
+      {
+        "en": "We need to review our plan.",
+        "vi": "Chúng ta cần xem xét lại kế hoạch."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "review your notes",
+        "vi": "ôn lại ghi chú"
+      }
+    ]
+  },
+  {
+    "id": "record",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "record",
+    "ipa": "/rɪˈkɔːd/",
+    "pos": "Động từ",
+    "meaning": "ghi lại, lưu lại thông tin.",
+    "example": "I record my daily expenses.",
+    "translation": "Tôi ghi lại các khoản chi tiêu hằng ngày.",
+    "collocation": "record daily expenses",
+    "collocationMeaning": "ghi lại chi tiêu hằng ngày",
+    "examples": [
+      {
+        "en": "I record my daily expenses.",
+        "vi": "Tôi ghi lại các khoản chi tiêu hằng ngày."
+      },
+      {
+        "en": "Please record your results in the table.",
+        "vi": "Hãy ghi kết quả của bạn vào bảng."
+      },
+      {
+        "en": "She records the number of steps she takes each day.",
+        "vi": "Cô ấy ghi lại số bước đi mỗi ngày."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "record daily expenses",
+        "vi": "ghi lại chi tiêu hằng ngày"
+      }
+    ]
+  },
+  {
+    "id": "protect",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "protect",
+    "ipa": "/prəˈtekt/",
+    "pos": "Động từ",
+    "meaning": "bảo vệ, giữ an toàn, tránh bị tổn hại.",
+    "example": "Use a strong password to protect your account.",
+    "translation": "Hãy dùng mật khẩu mạnh để bảo vệ tài khoản.",
+    "collocation": "protect your account",
+    "collocationMeaning": "bảo vệ tài khoản",
+    "examples": [
+      {
+        "en": "Use a strong password to protect your account.",
+        "vi": "Hãy dùng mật khẩu mạnh để bảo vệ tài khoản."
+      },
+      {
+        "en": "A hat can protect you from the sun.",
+        "vi": "Mũ có thể bảo vệ bạn khỏi ánh nắng."
+      },
+      {
+        "en": "We should protect the environment.",
+        "vi": "Chúng ta nên bảo vệ môi trường."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "protect your account",
+        "vi": "bảo vệ tài khoản"
+      }
+    ]
+  },
+  {
+    "id": "provide",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "provide",
+    "ipa": "/prəˈvaɪd/",
+    "pos": "Động từ",
+    "meaning": "cung cấp, đưa cho điều cần thiết.",
+    "example": "The school provides computers for students.",
+    "translation": "Nhà trường cung cấp máy tính cho sinh viên.",
+    "collocation": "provide computers for students",
+    "collocationMeaning": "cung cấp máy tính cho sinh viên",
+    "examples": [
+      {
+        "en": "The school provides computers for students.",
+        "vi": "Nhà trường cung cấp máy tính cho sinh viên."
+      },
+      {
+        "en": "Can you provide more information?",
+        "vi": "Bạn có thể cung cấp thêm thông tin không?"
+      },
+      {
+        "en": "This app provides useful lessons.",
+        "vi": "Ứng dụng này cung cấp những bài học hữu ích."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "provide computers for students",
+        "vi": "cung cấp máy tính cho sinh viên"
+      }
+    ]
+  },
+  {
+    "id": "succeed",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "succeed",
+    "ipa": "/səkˈsiːd/",
+    "pos": "Động từ",
+    "meaning": "thành công, đạt được mục tiêu.",
+    "example": "You can succeed if you keep trying.",
+    "translation": "Bạn có thể thành công nếu tiếp tục cố gắng.",
+    "collocation": "succeed in doing something",
+    "collocationMeaning": "thành công khi làm việc gì",
+    "examples": [
+      {
+        "en": "You can succeed if you keep trying.",
+        "vi": "Bạn có thể thành công nếu tiếp tục cố gắng."
+      },
+      {
+        "en": "She wants to succeed in her new job.",
+        "vi": "Cô ấy muốn thành công trong công việc mới."
+      },
+      {
+        "en": "We succeeded in finishing the project.",
+        "vi": "Chúng tôi đã hoàn thành dự án thành công."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "succeed in doing something",
+        "vi": "thành công khi làm việc gì"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-chat",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "chat",
+    "ipa": "/tʃæt/",
+    "pos": "Động từ",
+    "meaning": "trò chuyện, tán gẫu thân mật.",
+    "example": "I often chat with my friends after work.",
+    "translation": "Tôi thường trò chuyện với bạn bè sau giờ làm.",
+    "collocation": "chat with friends",
+    "collocationMeaning": "trò chuyện với bạn bè",
+    "examples": [
+      {
+        "en": "I often chat with my friends after work.",
+        "vi": "Tôi thường trò chuyện với bạn bè sau giờ làm."
+      },
+      {
+        "en": "We chatted over a cup of coffee.",
+        "vi": "Chúng tôi trò chuyện bên một tách cà phê."
+      },
+      {
+        "en": "Do you have time to chat?",
+        "vi": "Bạn có thời gian trò chuyện không?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "chat with friends",
+        "vi": "trò chuyện với bạn bè"
+      },
+      {
+        "en": "chat about work",
+        "vi": "trò chuyện về công việc"
+      },
+      {
+        "en": "chat online",
+        "vi": "trò chuyện trực tuyến"
+      },
+      {
+        "en": "chat on the phone",
+        "vi": "trò chuyện qua điện thoại"
+      },
+      {
+        "en": "chat over coffee",
+        "vi": "trò chuyện bên tách cà phê"
+      }
+    ]
+  },
+  {
+    "id": "greet",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "greet",
+    "ipa": "/ɡriːt/",
+    "pos": "Động từ",
+    "meaning": "chào hỏi, đón chào khi gặp ai.",
+    "example": "I greet my colleagues every morning.",
+    "translation": "Tôi chào hỏi đồng nghiệp mỗi sáng.",
+    "collocation": "greet a visitor",
+    "collocationMeaning": "chào đón khách",
+    "examples": [
+      {
+        "en": "I greet my colleagues every morning.",
+        "vi": "Tôi chào hỏi đồng nghiệp mỗi sáng."
+      },
+      {
+        "en": "She greeted me with a smile.",
+        "vi": "Cô ấy chào tôi bằng một nụ cười."
+      },
+      {
+        "en": "We greeted our guests at the door.",
+        "vi": "Chúng tôi đón chào khách ở cửa."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "greet a visitor",
+        "vi": "chào đón khách"
+      },
+      {
+        "en": "greet a guest",
+        "vi": "chào đón khách mời"
+      },
+      {
+        "en": "greet someone warmly",
+        "vi": "chào hỏi ai đó nồng nhiệt"
+      },
+      {
+        "en": "greet someone with a smile",
+        "vi": "chào ai đó bằng nụ cười"
+      },
+      {
+        "en": "greet each other",
+        "vi": "chào hỏi nhau"
+      }
+    ]
+  },
+  {
+    "id": "communicate",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "communicate",
+    "ipa": "/kəˈmjuːnɪkeɪt/",
+    "pos": "Động từ",
+    "meaning": "giao tiếp, truyền đạt hoặc trao đổi thông tin.",
+    "example": "We communicate in English at work.",
+    "translation": "Chúng tôi giao tiếp bằng tiếng Anh tại nơi làm việc.",
+    "collocation": "communicate clearly",
+    "collocationMeaning": "giao tiếp rõ ràng",
+    "examples": [
+      {
+        "en": "We communicate in English at work.",
+        "vi": "Chúng tôi giao tiếp bằng tiếng Anh tại nơi làm việc."
+      },
+      {
+        "en": "I communicate with my team every day.",
+        "vi": "Tôi trao đổi với nhóm của mình mỗi ngày."
+      },
+      {
+        "en": "Pictures help us communicate ideas.",
+        "vi": "Hình ảnh giúp chúng ta truyền đạt ý tưởng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "communicate clearly",
+        "vi": "giao tiếp rõ ràng"
+      },
+      {
+        "en": "communicate effectively",
+        "vi": "giao tiếp hiệu quả"
+      },
+      {
+        "en": "communicate with colleagues",
+        "vi": "trao đổi với đồng nghiệp"
+      },
+      {
+        "en": "communicate in English",
+        "vi": "giao tiếp bằng tiếng Anh"
+      },
+      {
+        "en": "communicate ideas",
+        "vi": "truyền đạt ý tưởng"
+      }
+    ]
+  },
+  {
+    "id": "disagree",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "disagree",
+    "ipa": "/ˌdɪsəˈɡriː/",
+    "pos": "Động từ",
+    "meaning": "không đồng ý, có ý kiến khác nhau.",
+    "example": "I disagree with that idea.",
+    "translation": "Tôi không đồng ý với ý tưởng đó.",
+    "collocation": "disagree with someone",
+    "collocationMeaning": "không đồng ý với ai",
+    "examples": [
+      {
+        "en": "I disagree with that idea.",
+        "vi": "Tôi không đồng ý với ý tưởng đó."
+      },
+      {
+        "en": "We sometimes disagree about money.",
+        "vi": "Đôi khi chúng tôi có ý kiến khác nhau về tiền bạc."
+      },
+      {
+        "en": "It's OK to disagree politely.",
+        "vi": "Không đồng ý một cách lịch sự là điều bình thường."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "disagree with someone",
+        "vi": "không đồng ý với ai"
+      },
+      {
+        "en": "disagree on a decision",
+        "vi": "không đồng thuận về một quyết định"
+      },
+      {
+        "en": "disagree about money",
+        "vi": "bất đồng về tiền bạc"
+      },
+      {
+        "en": "strongly disagree",
+        "vi": "hoàn toàn không đồng ý"
+      },
+      {
+        "en": "politely disagree",
+        "vi": "không đồng ý một cách lịch sự"
+      }
+    ]
+  },
+  {
+    "id": "express",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "express",
+    "ipa": "/ɪkˈspres/",
+    "pos": "Động từ",
+    "meaning": "bày tỏ, diễn đạt suy nghĩ hoặc cảm xúc.",
+    "example": "I want to express my opinion.",
+    "translation": "Tôi muốn bày tỏ ý kiến của mình.",
+    "collocation": "express an opinion",
+    "collocationMeaning": "bày tỏ ý kiến",
+    "examples": [
+      {
+        "en": "I want to express my opinion.",
+        "vi": "Tôi muốn bày tỏ ý kiến của mình."
+      },
+      {
+        "en": "It's hard to express my feelings in English.",
+        "vi": "Thật khó diễn đạt cảm xúc của tôi bằng tiếng Anh."
+      },
+      {
+        "en": "She expressed her thanks in a letter.",
+        "vi": "Cô ấy bày tỏ lời cảm ơn trong một lá thư."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "express an opinion",
+        "vi": "bày tỏ ý kiến"
+      },
+      {
+        "en": "express feelings",
+        "vi": "bày tỏ cảm xúc"
+      },
+      {
+        "en": "express concern",
+        "vi": "bày tỏ sự lo ngại"
+      },
+      {
+        "en": "express thanks",
+        "vi": "bày tỏ lời cảm ơn"
+      },
+      {
+        "en": "express yourself",
+        "vi": "diễn đạt suy nghĩ, cảm xúc của bản thân"
+      }
+    ]
+  },
+  {
+    "id": "apply",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "apply",
+    "ipa": "/əˈplaɪ/",
+    "pos": "Động từ",
+    "meaning": "① Nộp đơn, đăng ký (apply for). ② Áp dụng kiến thức hoặc phương pháp (apply something to).",
+    "example": "I want to apply for a new job.",
+    "translation": "Tôi muốn ứng tuyển một công việc mới.",
+    "collocation": "apply for a job",
+    "collocationMeaning": "ứng tuyển việc làm",
+    "examples": [
+      {
+        "en": "I want to apply for a new job.",
+        "vi": "Tôi muốn ứng tuyển một công việc mới."
+      },
+      {
+        "en": "She applied for a course online.",
+        "vi": "Cô ấy đăng ký một khóa học trực tuyến."
+      },
+      {
+        "en": "We can apply this method to our work.",
+        "vi": "Chúng ta có thể áp dụng phương pháp này vào công việc."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "apply for a job",
+        "vi": "ứng tuyển việc làm"
+      },
+      {
+        "en": "apply for a visa",
+        "vi": "xin thị thực"
+      },
+      {
+        "en": "apply for a course",
+        "vi": "đăng ký một khóa học"
+      },
+      {
+        "en": "apply a rule",
+        "vi": "áp dụng quy tắc"
+      },
+      {
+        "en": "apply a method",
+        "vi": "áp dụng phương pháp"
+      }
+    ]
+  },
+  {
+    "id": "achieve",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "achieve",
+    "ipa": "/əˈtʃiːv/",
+    "pos": "Động từ",
+    "meaning": "đạt được, hoàn thành mục tiêu nhờ nỗ lực.",
+    "example": "I want to achieve my goals this year.",
+    "translation": "Tôi muốn đạt được các mục tiêu của mình trong năm nay.",
+    "collocation": "achieve a goal",
+    "collocationMeaning": "đạt được mục tiêu",
+    "examples": [
+      {
+        "en": "I want to achieve my goals this year.",
+        "vi": "Tôi muốn đạt được các mục tiêu của mình trong năm nay."
+      },
+      {
+        "en": "She achieved a good result in the exam.",
+        "vi": "Cô ấy đạt kết quả tốt trong kỳ thi."
+      },
+      {
+        "en": "We can achieve more by working together.",
+        "vi": "Chúng ta có thể đạt được nhiều hơn khi cùng làm việc."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "achieve a goal",
+        "vi": "đạt được mục tiêu"
+      },
+      {
+        "en": "achieve success",
+        "vi": "đạt được thành công"
+      },
+      {
+        "en": "achieve good results",
+        "vi": "đạt kết quả tốt"
+      },
+      {
+        "en": "achieve an objective",
+        "vi": "đạt mục tiêu đề ra"
+      },
+      {
+        "en": "achieve a target",
+        "vi": "đạt chỉ tiêu"
+      }
+    ]
+  },
+  {
+    "id": "discover",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "discover",
+    "ipa": "/dɪˈskʌvə(r)/",
+    "pos": "Động từ",
+    "meaning": "khám phá, phát hiện, nhận ra điều trước đó chưa biết.",
+    "example": "I discovered a lovely café near my house.",
+    "translation": "Tôi phát hiện một quán cà phê dễ thương gần nhà.",
+    "collocation": "discover a new place",
+    "collocationMeaning": "khám phá một địa điểm mới",
+    "examples": [
+      {
+        "en": "I discovered a lovely café near my house.",
+        "vi": "Tôi phát hiện một quán cà phê dễ thương gần nhà."
+      },
+      {
+        "en": "We discovered a problem with the computer.",
+        "vi": "Chúng tôi phát hiện một vấn đề với máy tính."
+      },
+      {
+        "en": "She discovered that she enjoys cooking.",
+        "vi": "Cô ấy nhận ra rằng mình thích nấu ăn."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "discover a new place",
+        "vi": "khám phá một địa điểm mới"
+      },
+      {
+        "en": "discover a mistake",
+        "vi": "phát hiện sai sót"
+      },
+      {
+        "en": "discover the truth",
+        "vi": "phát hiện sự thật"
+      },
+      {
+        "en": "discover a solution",
+        "vi": "tìm ra giải pháp"
+      },
+      {
+        "en": "discover a problem",
+        "vi": "phát hiện vấn đề"
+      }
+    ]
+  },
+  {
+    "id": "depend",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "depend",
+    "ipa": "/dɪˈpend/",
+    "pos": "Động từ",
+    "meaning": "① Phụ thuộc vào điều kiện. ② Dựa vào, trông cậy vào ai đó. Thường dùng với on.",
+    "example": "Our trip depends on the weather.",
+    "translation": "Chuyến đi của chúng tôi phụ thuộc vào thời tiết.",
+    "collocation": "depend on the weather",
+    "collocationMeaning": "phụ thuộc vào thời tiết",
+    "examples": [
+      {
+        "en": "Our trip depends on the weather.",
+        "vi": "Chuyến đi của chúng tôi phụ thuộc vào thời tiết."
+      },
+      {
+        "en": "Children depend on their parents.",
+        "vi": "Trẻ em dựa vào cha mẹ."
+      },
+      {
+        "en": "You can depend on me.",
+        "vi": "Bạn có thể trông cậy vào tôi."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "depend on the weather",
+        "vi": "phụ thuộc vào thời tiết"
+      },
+      {
+        "en": "depend on others",
+        "vi": "dựa vào người khác"
+      },
+      {
+        "en": "depend on the situation",
+        "vi": "phụ thuộc vào tình huống"
+      },
+      {
+        "en": "depend on your parents",
+        "vi": "phụ thuộc vào cha mẹ"
+      },
+      {
+        "en": "depend heavily on",
+        "vi": "phụ thuộc rất nhiều vào"
+      }
+    ]
+  },
+  {
+    "id": "fail",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "fail",
+    "ipa": "/feɪl/",
+    "pos": "Động từ",
+    "meaning": "① Thất bại, không đạt mục tiêu. ② Thi trượt hoặc không thực hiện được việc gì.",
+    "example": "Don't give up if you fail.",
+    "translation": "Đừng bỏ cuộc nếu bạn thất bại.",
+    "collocation": "fail an exam",
+    "collocationMeaning": "thi trượt",
+    "examples": [
+      {
+        "en": "Don't give up if you fail.",
+        "vi": "Đừng bỏ cuộc nếu bạn thất bại."
+      },
+      {
+        "en": "He failed his driving test.",
+        "vi": "Anh ấy đã thi trượt bài thi lái xe."
+      },
+      {
+        "en": "I failed to finish the report on time.",
+        "vi": "Tôi không hoàn thành được báo cáo đúng hạn."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fail an exam",
+        "vi": "thi trượt"
+      },
+      {
+        "en": "fail a driving test",
+        "vi": "thi trượt bài thi lái xe"
+      },
+      {
+        "en": "fail to meet a deadline",
+        "vi": "không hoàn thành đúng hạn"
+      },
+      {
+        "en": "fail to understand",
+        "vi": "không hiểu được"
+      },
+      {
+        "en": "fail to achieve a goal",
+        "vi": "không đạt được mục tiêu"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-appointment",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "appointment",
+    "ipa": "/əˈpɔɪntmənt/",
+    "pos": "Danh từ",
+    "meaning": "Cuộc hẹn, lịch hẹn.",
+    "example": "I have an appointment at ten.",
+    "translation": "Tôi có lịch hẹn lúc 10 giờ.",
+    "collocation": "make an appointment",
+    "collocationMeaning": "đặt lịch hẹn",
+    "examples": [
+      {
+        "en": "I have an appointment at ten.",
+        "vi": "Tôi có lịch hẹn lúc 10 giờ."
+      },
+      {
+        "en": "Can I make an appointment for Friday?",
+        "vi": "Tôi có thể đặt lịch hẹn vào thứ Sáu không?"
+      },
+      {
+        "en": "She cancelled her appointment yesterday.",
+        "vi": "Cô ấy đã hủy cuộc hẹn hôm qua."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "make an appointment",
+        "vi": "đặt lịch hẹn"
+      },
+      {
+        "en": "book an appointment",
+        "vi": "đặt lịch hẹn"
+      },
+      {
+        "en": "cancel an appointment",
+        "vi": "hủy cuộc hẹn"
+      },
+      {
+        "en": "miss an appointment",
+        "vi": "lỡ cuộc hẹn"
+      },
+      {
+        "en": "a dental appointment",
+        "vi": "lịch hẹn khám răng"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-directions",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "directions",
+    "ipa": "/daɪˈrekʃənz/",
+    "pos": "Danh từ số nhiều",
+    "meaning": "Chỉ dẫn đường đi.",
+    "example": "Excuse me, can you give me directions?",
+    "translation": "Xin lỗi, bạn có thể chỉ đường cho tôi không?",
+    "collocation": "ask for directions",
+    "collocationMeaning": "hỏi đường",
+    "examples": [
+      {
+        "en": "Excuse me, can you give me directions?",
+        "vi": "Xin lỗi, bạn có thể chỉ đường cho tôi không?"
+      },
+      {
+        "en": "I asked a woman for directions.",
+        "vi": "Tôi hỏi một người phụ nữ đường đi."
+      },
+      {
+        "en": "We followed the directions on our phones.",
+        "vi": "Chúng tôi đi theo hướng dẫn trên điện thoại."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "ask for directions",
+        "vi": "hỏi đường"
+      },
+      {
+        "en": "give directions",
+        "vi": "chỉ đường"
+      },
+      {
+        "en": "follow directions",
+        "vi": "làm theo chỉ dẫn"
+      },
+      {
+        "en": "clear directions",
+        "vi": "chỉ dẫn rõ ràng"
+      },
+      {
+        "en": "directions to the station",
+        "vi": "chỉ dẫn đường đến nhà ga"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-entrance",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "entrance",
+    "ipa": "/ˈentrəns/",
+    "pos": "Danh từ",
+    "meaning": "Lối vào, cửa vào.",
+    "example": "The entrance is next to the café.",
+    "translation": "Lối vào nằm cạnh quán cà phê.",
+    "collocation": "main entrance",
+    "collocationMeaning": "lối vào chính",
+    "examples": [
+      {
+        "en": "The entrance is next to the café.",
+        "vi": "Lối vào nằm cạnh quán cà phê."
+      },
+      {
+        "en": "Let's meet at the main entrance.",
+        "vi": "Chúng ta gặp nhau ở lối vào chính nhé."
+      },
+      {
+        "en": "Is this the entrance to the library?",
+        "vi": "Đây có phải lối vào thư viện không?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "main entrance",
+        "vi": "lối vào chính"
+      },
+      {
+        "en": "front entrance",
+        "vi": "lối vào phía trước"
+      },
+      {
+        "en": "side entrance",
+        "vi": "lối vào bên hông"
+      },
+      {
+        "en": "entrance door",
+        "vi": "cửa ra vào"
+      },
+      {
+        "en": "entrance to a building",
+        "vi": "lối vào một tòa nhà"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-exit",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "exit",
+    "ipa": "/ˈeksɪt/",
+    "pos": "Danh từ",
+    "meaning": "Lối ra, cửa ra.",
+    "example": "Where is the nearest exit?",
+    "translation": "Lối ra gần nhất ở đâu?",
+    "collocation": "emergency exit",
+    "collocationMeaning": "lối thoát hiểm",
+    "examples": [
+      {
+        "en": "Where is the nearest exit?",
+        "vi": "Lối ra gần nhất ở đâu?"
+      },
+      {
+        "en": "The exit is on your left.",
+        "vi": "Lối ra ở bên trái bạn."
+      },
+      {
+        "en": "Please keep the emergency exit clear.",
+        "vi": "Vui lòng không chắn lối thoát hiểm."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "emergency exit",
+        "vi": "lối thoát hiểm"
+      },
+      {
+        "en": "fire exit",
+        "vi": "lối thoát hiểm khi có cháy"
+      },
+      {
+        "en": "nearest exit",
+        "vi": "lối ra gần nhất"
+      },
+      {
+        "en": "exit sign",
+        "vi": "biển chỉ dẫn lối ra"
+      },
+      {
+        "en": "exit door",
+        "vi": "cửa thoát ra"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-passenger",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "passenger",
+    "ipa": "/ˈpæsəndʒə(r)/",
+    "pos": "Danh từ",
+    "meaning": "Hành khách.",
+    "example": "Each passenger has a ticket.",
+    "translation": "Mỗi hành khách có một vé.",
+    "collocation": "bus passenger",
+    "collocationMeaning": "hành khách xe buýt",
+    "examples": [
+      {
+        "en": "Each passenger has a ticket.",
+        "vi": "Mỗi hành khách có một vé."
+      },
+      {
+        "en": "There are six passengers in the van.",
+        "vi": "Có sáu hành khách trong xe."
+      },
+      {
+        "en": "The passenger next to me was reading.",
+        "vi": "Hành khách ngồi cạnh tôi đang đọc sách."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "bus passenger",
+        "vi": "hành khách xe buýt"
+      },
+      {
+        "en": "train passenger",
+        "vi": "hành khách đi tàu"
+      },
+      {
+        "en": "airline passenger",
+        "vi": "hành khách đi máy bay"
+      },
+      {
+        "en": "passenger seat",
+        "vi": "ghế hành khách"
+      },
+      {
+        "en": "passenger train",
+        "vi": "tàu chở khách"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-platform",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "platform",
+    "ipa": "/ˈplætfɔːm/",
+    "pos": "Danh từ",
+    "meaning": "Sân ga, khu vực đón và xuống tàu.",
+    "example": "Our train leaves from platform four.",
+    "translation": "Tàu của chúng ta khởi hành từ sân ga số 4.",
+    "collocation": "railway platform",
+    "collocationMeaning": "sân ga đường sắt",
+    "examples": [
+      {
+        "en": "Our train leaves from platform four.",
+        "vi": "Tàu của chúng ta khởi hành từ sân ga số 4."
+      },
+      {
+        "en": "They are waiting on the platform.",
+        "vi": "Họ đang đợi trên sân ga."
+      },
+      {
+        "en": "Which platform do I need?",
+        "vi": "Tôi cần đến sân ga nào?"
+      }
+    ],
+    "collocations": [
+      {
+        "en": "railway platform",
+        "vi": "sân ga đường sắt"
+      },
+      {
+        "en": "platform number",
+        "vi": "số sân ga"
+      },
+      {
+        "en": "platform edge",
+        "vi": "mép sân ga"
+      },
+      {
+        "en": "wait on the platform",
+        "vi": "đợi trên sân ga"
+      },
+      {
+        "en": "leave from platform 2",
+        "vi": "khởi hành từ sân ga số 2"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-traffic",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "traffic",
+    "ipa": "/ˈtræfɪk/",
+    "pos": "Danh từ không đếm được",
+    "meaning": "Giao thông, lượng xe cộ lưu thông.",
+    "example": "The traffic is very heavy today.",
+    "translation": "Hôm nay giao thông rất đông đúc.",
+    "collocation": "heavy traffic",
+    "collocationMeaning": "giao thông đông đúc",
+    "examples": [
+      {
+        "en": "The traffic is very heavy today.",
+        "vi": "Hôm nay giao thông rất đông đúc."
+      },
+      {
+        "en": "I was late because of the traffic.",
+        "vi": "Tôi đến muộn vì đường đông xe."
+      },
+      {
+        "en": "We left early to avoid the traffic.",
+        "vi": "Chúng tôi đi sớm để tránh đường đông xe."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "heavy traffic",
+        "vi": "giao thông đông đúc"
+      },
+      {
+        "en": "traffic jam",
+        "vi": "ùn tắc giao thông"
+      },
+      {
+        "en": "traffic lights",
+        "vi": "đèn giao thông"
+      },
+      {
+        "en": "road traffic",
+        "vi": "giao thông đường bộ"
+      },
+      {
+        "en": "avoid traffic",
+        "vi": "tránh đường đông xe"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-petrol",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "petrol",
+    "ipa": "/ˈpetrəl/",
+    "pos": "Danh từ không đếm được",
+    "meaning": "Xăng (Anh–Anh; Anh–Mỹ thường dùng *gas* hoặc *gasoline*).",
+    "example": "We need some petrol before we go.",
+    "translation": "Chúng ta cần đổ xăng trước khi đi.",
+    "collocation": "petrol station",
+    "collocationMeaning": "trạm xăng",
+    "examples": [
+      {
+        "en": "We need some petrol before we go.",
+        "vi": "Chúng ta cần đổ xăng trước khi đi."
+      },
+      {
+        "en": "Is there a petrol station near here?",
+        "vi": "Gần đây có cây xăng không?"
+      },
+      {
+        "en": "My car uses very little petrol.",
+        "vi": "Xe của tôi tốn rất ít xăng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "petrol station",
+        "vi": "trạm xăng"
+      },
+      {
+        "en": "petrol prices",
+        "vi": "giá xăng"
+      },
+      {
+        "en": "petrol tank",
+        "vi": "bình xăng"
+      },
+      {
+        "en": "petrol engine",
+        "vi": "động cơ chạy xăng"
+      },
+      {
+        "en": "run out of petrol",
+        "vi": "hết xăng"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-miss",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "miss",
+    "ipa": "/mɪs/",
+    "pos": "Động từ",
+    "meaning": "① Lỡ, bỏ lỡ. ② Nhớ nhung.",
+    "example": "Hurry up, or we'll miss the bus.",
+    "translation": "Nhanh lên, nếu không chúng ta sẽ lỡ xe buýt.",
+    "collocation": "miss the bus",
+    "collocationMeaning": "lỡ xe buýt",
+    "examples": [
+      {
+        "en": "Hurry up, or we'll miss the bus.",
+        "vi": "Nhanh lên, nếu không chúng ta sẽ lỡ xe buýt."
+      },
+      {
+        "en": "I missed the meeting this morning.",
+        "vi": "Tôi đã lỡ buổi họp sáng nay."
+      },
+      {
+        "en": "I miss my family when I travel.",
+        "vi": "Tôi nhớ gia đình khi đi xa."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "miss the bus",
+        "vi": "lỡ xe buýt"
+      },
+      {
+        "en": "miss a flight",
+        "vi": "lỡ chuyến bay"
+      },
+      {
+        "en": "miss a class",
+        "vi": "bỏ lỡ buổi học"
+      },
+      {
+        "en": "miss an opportunity",
+        "vi": "bỏ lỡ cơ hội"
+      },
+      {
+        "en": "miss your family",
+        "vi": "nhớ gia đình"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-catch",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "catch",
+    "ipa": "/kætʃ/",
+    "pos": "Động từ",
+    "meaning": "① Đón, bắt kịp (phương tiện). ② Bắt, chụp lấy. ③ Mắc bệnh.",
+    "example": "I catch the bus to work every day.",
+    "translation": "Tôi đón xe buýt đi làm mỗi ngày.",
+    "collocation": "catch a bus",
+    "collocationMeaning": "đón xe buýt",
+    "examples": [
+      {
+        "en": "I catch the bus to work every day.",
+        "vi": "Tôi đón xe buýt đi làm mỗi ngày."
+      },
+      {
+        "en": "Can you catch the ball?",
+        "vi": "Bạn có thể bắt quả bóng không?"
+      },
+      {
+        "en": "Be careful not to catch a cold.",
+        "vi": "Cẩn thận để không bị cảm lạnh."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "catch a bus",
+        "vi": "đón xe buýt"
+      },
+      {
+        "en": "catch a train",
+        "vi": "đón tàu"
+      },
+      {
+        "en": "catch a flight",
+        "vi": "bắt kịp chuyến bay"
+      },
+      {
+        "en": "catch a ball",
+        "vi": "bắt bóng"
+      },
+      {
+        "en": "catch a cold",
+        "vi": "bị cảm lạnh"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-fridge",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "fridge",
+    "ipa": "/frɪdʒ/",
+    "pos": "Danh từ",
+    "meaning": "Tủ lạnh.",
+    "example": "Put the milk in the fridge.",
+    "translation": "Hãy cho sữa vào tủ lạnh.",
+    "collocation": "fridge door",
+    "collocationMeaning": "cửa tủ lạnh",
+    "examples": [
+      {
+        "en": "Put the milk in the fridge.",
+        "vi": "Hãy cho sữa vào tủ lạnh."
+      },
+      {
+        "en": "There is some juice in the fridge.",
+        "vi": "Có một ít nước ép trong tủ lạnh."
+      },
+      {
+        "en": "Our fridge stopped working last night.",
+        "vi": "Tủ lạnh nhà tôi đã ngừng hoạt động tối qua."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "fridge door",
+        "vi": "cửa tủ lạnh"
+      },
+      {
+        "en": "open the fridge",
+        "vi": "mở tủ lạnh"
+      },
+      {
+        "en": "keep food in the fridge",
+        "vi": "bảo quản thức ăn trong tủ lạnh"
+      },
+      {
+        "en": "clean the fridge",
+        "vi": "vệ sinh tủ lạnh"
+      },
+      {
+        "en": "an empty fridge",
+        "vi": "tủ lạnh trống"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-oven",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "oven",
+    "ipa": "/ˈʌvən/",
+    "pos": "Danh từ",
+    "meaning": "Lò nướng.",
+    "example": "I bake bread in the oven.",
+    "translation": "Tôi nướng bánh mì trong lò.",
+    "collocation": "preheat the oven",
+    "collocationMeaning": "làm nóng lò trước",
+    "examples": [
+      {
+        "en": "I bake bread in the oven.",
+        "vi": "Tôi nướng bánh mì trong lò."
+      },
+      {
+        "en": "The oven is still hot.",
+        "vi": "Lò nướng vẫn còn nóng."
+      },
+      {
+        "en": "Please turn off the oven.",
+        "vi": "Hãy tắt lò nướng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "preheat the oven",
+        "vi": "làm nóng lò trước"
+      },
+      {
+        "en": "gas oven",
+        "vi": "lò nướng gas"
+      },
+      {
+        "en": "electric oven",
+        "vi": "lò nướng điện"
+      },
+      {
+        "en": "oven temperature",
+        "vi": "nhiệt độ lò nướng"
+      },
+      {
+        "en": "put something in the oven",
+        "vi": "cho vật gì vào lò nướng"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-cupboard",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "cupboard",
+    "ipa": "/ˈkʌbəd/",
+    "pos": "Danh từ",
+    "meaning": "Tủ có cửa, dùng để đựng đồ.",
+    "example": "The cups are in the cupboard.",
+    "translation": "Những chiếc cốc ở trong tủ.",
+    "collocation": "kitchen cupboard",
+    "collocationMeaning": "tủ bếp",
+    "examples": [
+      {
+        "en": "The cups are in the cupboard.",
+        "vi": "Những chiếc cốc ở trong tủ."
+      },
+      {
+        "en": "I keep my tea in this cupboard.",
+        "vi": "Tôi để trà trong chiếc tủ này."
+      },
+      {
+        "en": "Please close the cupboard door.",
+        "vi": "Hãy đóng cửa tủ."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "kitchen cupboard",
+        "vi": "tủ bếp"
+      },
+      {
+        "en": "cupboard door",
+        "vi": "cửa tủ"
+      },
+      {
+        "en": "cupboard space",
+        "vi": "không gian chứa đồ trong tủ"
+      },
+      {
+        "en": "built-in cupboard",
+        "vi": "tủ âm tường"
+      },
+      {
+        "en": "open the cupboard",
+        "vi": "mở tủ"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-washing-machine",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "washing machine",
+    "ipa": "/ˈwɒʃɪŋ məˌʃiːn/",
+    "pos": "Danh từ",
+    "meaning": "Máy giặt.",
+    "example": "I put my clothes in the washing machine.",
+    "translation": "Tôi cho quần áo vào máy giặt.",
+    "collocation": "load the washing machine",
+    "collocationMeaning": "cho đồ vào máy giặt",
+    "examples": [
+      {
+        "en": "I put my clothes in the washing machine.",
+        "vi": "Tôi cho quần áo vào máy giặt."
+      },
+      {
+        "en": "The washing machine is in the bathroom.",
+        "vi": "Máy giặt ở trong phòng tắm."
+      },
+      {
+        "en": "Our washing machine is very quiet.",
+        "vi": "Máy giặt nhà tôi hoạt động rất êm."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "load the washing machine",
+        "vi": "cho đồ vào máy giặt"
+      },
+      {
+        "en": "empty the washing machine",
+        "vi": "lấy đồ ra khỏi máy giặt"
+      },
+      {
+        "en": "switch on the washing machine",
+        "vi": "bật máy giặt"
+      },
+      {
+        "en": "washing machine cycle",
+        "vi": "chu trình giặt"
+      },
+      {
+        "en": "front-loading washing machine",
+        "vi": "máy giặt cửa trước"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-furniture",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "furniture",
+    "ipa": "/ˈfɜːnɪtʃə(r)/",
+    "pos": "Danh từ không đếm được",
+    "meaning": "Đồ nội thất.",
+    "example": "We need some new furniture.",
+    "translation": "Chúng tôi cần một ít đồ nội thất mới.",
+    "collocation": "wooden furniture",
+    "collocationMeaning": "đồ nội thất bằng gỗ",
+    "examples": [
+      {
+        "en": "We need some new furniture.",
+        "vi": "Chúng tôi cần một ít đồ nội thất mới."
+      },
+      {
+        "en": "The room has very little furniture.",
+        "vi": "Căn phòng có rất ít đồ nội thất."
+      },
+      {
+        "en": "They bought furniture for their new home.",
+        "vi": "Họ mua đồ nội thất cho nhà mới."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "wooden furniture",
+        "vi": "đồ nội thất bằng gỗ"
+      },
+      {
+        "en": "office furniture",
+        "vi": "đồ nội thất văn phòng"
+      },
+      {
+        "en": "garden furniture",
+        "vi": "đồ nội thất sân vườn"
+      },
+      {
+        "en": "a piece of furniture",
+        "vi": "một món đồ nội thất"
+      },
+      {
+        "en": "furniture store",
+        "vi": "cửa hàng nội thất"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-pillow",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "pillow",
+    "ipa": "/ˈpɪləʊ/",
+    "pos": "Danh từ",
+    "meaning": "Gối nằm.",
+    "example": "I sleep with two pillows.",
+    "translation": "Tôi ngủ với hai chiếc gối.",
+    "collocation": "soft pillow",
+    "collocationMeaning": "gối mềm",
+    "examples": [
+      {
+        "en": "I sleep with two pillows.",
+        "vi": "Tôi ngủ với hai chiếc gối."
+      },
+      {
+        "en": "This pillow is too hard for me.",
+        "vi": "Chiếc gối này quá cứng đối với tôi."
+      },
+      {
+        "en": "She put her phone under her pillow.",
+        "vi": "Cô ấy đặt điện thoại dưới gối."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "soft pillow",
+        "vi": "gối mềm"
+      },
+      {
+        "en": "firm pillow",
+        "vi": "gối chắc, ít lún"
+      },
+      {
+        "en": "extra pillow",
+        "vi": "gối bổ sung"
+      },
+      {
+        "en": "travel pillow",
+        "vi": "gối du lịch"
+      },
+      {
+        "en": "pillow cover",
+        "vi": "vỏ gối"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-blanket",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "blanket",
+    "ipa": "/ˈblæŋkɪt/",
+    "pos": "Danh từ",
+    "meaning": "Chăn, mền.",
+    "example": "I need a blanket because it's cold.",
+    "translation": "Tôi cần một chiếc chăn vì trời lạnh.",
+    "collocation": "warm blanket",
+    "collocationMeaning": "chăn ấm",
+    "examples": [
+      {
+        "en": "I need a blanket because it's cold.",
+        "vi": "Tôi cần một chiếc chăn vì trời lạnh."
+      },
+      {
+        "en": "The baby is sleeping under a blanket.",
+        "vi": "Em bé đang ngủ dưới chăn."
+      },
+      {
+        "en": "He keeps a blanket in the car.",
+        "vi": "Anh ấy để một chiếc chăn trong xe."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "warm blanket",
+        "vi": "chăn ấm"
+      },
+      {
+        "en": "woollen blanket",
+        "vi": "chăn len"
+      },
+      {
+        "en": "electric blanket",
+        "vi": "chăn điện"
+      },
+      {
+        "en": "extra blanket",
+        "vi": "chăn bổ sung"
+      },
+      {
+        "en": "wrap yourself in a blanket",
+        "vi": "quấn chăn quanh người"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-mirror",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "mirror",
+    "ipa": "/ˈmɪrə(r)/",
+    "pos": "Danh từ",
+    "meaning": "Gương.",
+    "example": "I looked in the mirror before work.",
+    "translation": "Tôi soi gương trước khi đi làm.",
+    "collocation": "look in the mirror",
+    "collocationMeaning": "soi gương",
+    "examples": [
+      {
+        "en": "I looked in the mirror before work.",
+        "vi": "Tôi soi gương trước khi đi làm."
+      },
+      {
+        "en": "There is a small mirror by the door.",
+        "vi": "Có một chiếc gương nhỏ cạnh cửa."
+      },
+      {
+        "en": "Please clean the mirror in the bathroom.",
+        "vi": "Hãy lau gương trong phòng tắm."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "look in the mirror",
+        "vi": "soi gương"
+      },
+      {
+        "en": "bathroom mirror",
+        "vi": "gương phòng tắm"
+      },
+      {
+        "en": "full-length mirror",
+        "vi": "gương soi toàn thân"
+      },
+      {
+        "en": "rear-view mirror",
+        "vi": "gương chiếu hậu"
+      },
+      {
+        "en": "wall mirror",
+        "vi": "gương treo tường"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-carpet",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "carpet",
+    "ipa": "/ˈkɑːpɪt/",
+    "pos": "Danh từ",
+    "meaning": "Thảm trải sàn.",
+    "example": "There is a blue carpet in the living room.",
+    "translation": "Có một tấm thảm màu xanh trong phòng khách.",
+    "collocation": "thick carpet",
+    "collocationMeaning": "thảm dày",
+    "examples": [
+      {
+        "en": "There is a blue carpet in the living room.",
+        "vi": "Có một tấm thảm màu xanh trong phòng khách."
+      },
+      {
+        "en": "The children are sitting on the carpet.",
+        "vi": "Bọn trẻ đang ngồi trên thảm."
+      },
+      {
+        "en": "We need to clean the carpet today.",
+        "vi": "Hôm nay chúng ta cần vệ sinh thảm."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "thick carpet",
+        "vi": "thảm dày"
+      },
+      {
+        "en": "fitted carpet",
+        "vi": "thảm phủ kín sàn"
+      },
+      {
+        "en": "carpet cleaner",
+        "vi": "máy hoặc chất làm sạch thảm"
+      },
+      {
+        "en": "lay a carpet",
+        "vi": "trải thảm"
+      },
+      {
+        "en": "vacuum the carpet",
+        "vi": "hút bụi thảm"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-ceiling",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "ceiling",
+    "ipa": "/ˈsiːlɪŋ/",
+    "pos": "Danh từ",
+    "meaning": "Trần nhà.",
+    "example": "The ceiling in this room is very high.",
+    "translation": "Trần của căn phòng này rất cao.",
+    "collocation": "high ceiling",
+    "collocationMeaning": "trần cao",
+    "examples": [
+      {
+        "en": "The ceiling in this room is very high.",
+        "vi": "Trần của căn phòng này rất cao."
+      },
+      {
+        "en": "There is a fan on the ceiling.",
+        "vi": "Có một chiếc quạt trên trần nhà."
+      },
+      {
+        "en": "We painted the ceiling white.",
+        "vi": "Chúng tôi sơn trần nhà màu trắng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "high ceiling",
+        "vi": "trần cao"
+      },
+      {
+        "en": "low ceiling",
+        "vi": "trần thấp"
+      },
+      {
+        "en": "ceiling fan",
+        "vi": "quạt trần"
+      },
+      {
+        "en": "ceiling light",
+        "vi": "đèn trần"
+      },
+      {
+        "en": "paint the ceiling",
+        "vi": "sơn trần nhà"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-roof",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "roof",
+    "ipa": "/ruːf/",
+    "pos": "Danh từ",
+    "meaning": "mái nhà; nóc xe.",
+    "example": "The house has a red roof.",
+    "translation": "Ngôi nhà có mái màu đỏ.",
+    "collocation": "a flat roof",
+    "collocationMeaning": "mái bằng",
+    "examples": [
+      {
+        "en": "The house has a red roof.",
+        "vi": "Ngôi nhà có mái màu đỏ."
+      },
+      {
+        "en": "We need to repair the roof.",
+        "vi": "Chúng ta cần sửa mái nhà."
+      },
+      {
+        "en": "The bags are on the roof of the car.",
+        "vi": "Những chiếc túi ở trên nóc xe."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a flat roof",
+        "vi": "mái bằng"
+      },
+      {
+        "en": "a tiled roof",
+        "vi": "mái ngói"
+      },
+      {
+        "en": "a leaking roof",
+        "vi": "mái nhà bị dột"
+      },
+      {
+        "en": "repair the roof",
+        "vi": "sửa mái nhà"
+      },
+      {
+        "en": "the roof of a car",
+        "vi": "nóc xe ô tô"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-stairs",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "stairs",
+    "ipa": "/steəz/",
+    "pos": "Danh từ số nhiều",
+    "meaning": "cầu thang; các bậc thang.",
+    "example": "I walk up the stairs every morning.",
+    "translation": "Tôi đi bộ lên cầu thang mỗi sáng.",
+    "collocation": "go up the stairs",
+    "collocationMeaning": "đi lên cầu thang",
+    "examples": [
+      {
+        "en": "I walk up the stairs every morning.",
+        "vi": "Tôi đi bộ lên cầu thang mỗi sáng."
+      },
+      {
+        "en": "Be careful on the stairs.",
+        "vi": "Cẩn thận khi đi cầu thang."
+      },
+      {
+        "en": "She is waiting at the bottom of the stairs.",
+        "vi": "Cô ấy đang đợi dưới chân cầu thang."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go up the stairs",
+        "vi": "đi lên cầu thang"
+      },
+      {
+        "en": "go down the stairs",
+        "vi": "đi xuống cầu thang"
+      },
+      {
+        "en": "a flight of stairs",
+        "vi": "một đoạn cầu thang"
+      },
+      {
+        "en": "the top of the stairs",
+        "vi": "đầu cầu thang phía trên"
+      },
+      {
+        "en": "wooden stairs",
+        "vi": "cầu thang gỗ"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-upstairs",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "upstairs",
+    "ipa": "/ʌpˈsteəz/",
+    "pos": "Trạng từ, tính từ",
+    "meaning": "ở hoặc lên tầng trên.",
+    "example": "My bedroom is upstairs.",
+    "translation": "Phòng ngủ của tôi ở tầng trên.",
+    "collocation": "go upstairs",
+    "collocationMeaning": "đi lên tầng trên",
+    "examples": [
+      {
+        "en": "My bedroom is upstairs.",
+        "vi": "Phòng ngủ của tôi ở tầng trên."
+      },
+      {
+        "en": "I'll go upstairs and get my phone.",
+        "vi": "Tôi sẽ lên tầng trên lấy điện thoại."
+      },
+      {
+        "en": "The upstairs bathroom is small.",
+        "vi": "Phòng tắm ở tầng trên khá nhỏ."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go upstairs",
+        "vi": "đi lên tầng trên"
+      },
+      {
+        "en": "run upstairs",
+        "vi": "chạy lên tầng trên"
+      },
+      {
+        "en": "an upstairs bedroom",
+        "vi": "phòng ngủ ở tầng trên"
+      },
+      {
+        "en": "an upstairs window",
+        "vi": "cửa sổ tầng trên"
+      },
+      {
+        "en": "an upstairs bathroom",
+        "vi": "phòng tắm tầng trên"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-downstairs",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "downstairs",
+    "ipa": "/ˌdaʊnˈsteəz/",
+    "pos": "Trạng từ",
+    "meaning": "ở hoặc xuống tầng dưới.",
+    "example": "Dad is downstairs making breakfast.",
+    "translation": "Bố đang ở tầng dưới chuẩn bị bữa sáng.",
+    "collocation": "go downstairs",
+    "collocationMeaning": "đi xuống tầng dưới",
+    "examples": [
+      {
+        "en": "Dad is downstairs making breakfast.",
+        "vi": "Bố đang ở tầng dưới chuẩn bị bữa sáng."
+      },
+      {
+        "en": "Come downstairs for dinner.",
+        "vi": "Xuống tầng dưới ăn tối đi."
+      },
+      {
+        "en": "I'll wait downstairs.",
+        "vi": "Tôi sẽ đợi ở tầng dưới."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "go downstairs",
+        "vi": "đi xuống tầng dưới"
+      },
+      {
+        "en": "come downstairs",
+        "vi": "đi xuống tầng dưới (về phía người nói)"
+      },
+      {
+        "en": "run downstairs",
+        "vi": "chạy xuống tầng dưới"
+      },
+      {
+        "en": "wait downstairs",
+        "vi": "đợi ở tầng dưới"
+      },
+      {
+        "en": "live downstairs",
+        "vi": "sống ở tầng dưới"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-shelf",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "shelf",
+    "ipa": "/ʃelf/",
+    "pos": "Danh từ",
+    "meaning": "kệ; ngăn kệ. Số nhiều: shelves.",
+    "example": "Put the books on the shelf.",
+    "translation": "Hãy đặt sách lên kệ.",
+    "collocation": "the top shelf",
+    "collocationMeaning": "ngăn kệ trên cùng",
+    "examples": [
+      {
+        "en": "Put the books on the shelf.",
+        "vi": "Hãy đặt sách lên kệ."
+      },
+      {
+        "en": "My phone is on the top shelf.",
+        "vi": "Điện thoại của tôi ở ngăn kệ trên cùng."
+      },
+      {
+        "en": "There is a small shelf above the desk.",
+        "vi": "Có một chiếc kệ nhỏ phía trên bàn làm việc."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "the top shelf",
+        "vi": "ngăn kệ trên cùng"
+      },
+      {
+        "en": "the bottom shelf",
+        "vi": "ngăn kệ dưới cùng"
+      },
+      {
+        "en": "a wooden shelf",
+        "vi": "kệ gỗ"
+      },
+      {
+        "en": "a kitchen shelf",
+        "vi": "kệ trong bếp"
+      },
+      {
+        "en": "put something on a shelf",
+        "vi": "đặt vật gì đó lên kệ"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-drawer",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "drawer",
+    "ipa": "/drɔː(r)/",
+    "pos": "Danh từ",
+    "meaning": "ngăn kéo.",
+    "example": "I keep my keys in this drawer.",
+    "translation": "Tôi để chìa khóa trong ngăn kéo này.",
+    "collocation": "a desk drawer",
+    "collocationMeaning": "ngăn kéo bàn làm việc",
+    "examples": [
+      {
+        "en": "I keep my keys in this drawer.",
+        "vi": "Tôi để chìa khóa trong ngăn kéo này."
+      },
+      {
+        "en": "Please open the top drawer.",
+        "vi": "Hãy mở ngăn kéo trên cùng."
+      },
+      {
+        "en": "The drawer is full of old papers.",
+        "vi": "Ngăn kéo đầy giấy tờ cũ."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a desk drawer",
+        "vi": "ngăn kéo bàn làm việc"
+      },
+      {
+        "en": "the top drawer",
+        "vi": "ngăn kéo trên cùng"
+      },
+      {
+        "en": "a kitchen drawer",
+        "vi": "ngăn kéo trong bếp"
+      },
+      {
+        "en": "open a drawer",
+        "vi": "mở ngăn kéo"
+      },
+      {
+        "en": "a chest of drawers",
+        "vi": "tủ có nhiều ngăn kéo"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-lamp",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "lamp",
+    "ipa": "/læmp/",
+    "pos": "Danh từ",
+    "meaning": "đèn (dùng để chiếu sáng).",
+    "example": "I read books under a small lamp.",
+    "translation": "Tôi đọc sách dưới ánh sáng của một chiếc đèn nhỏ.",
+    "collocation": "a desk lamp",
+    "collocationMeaning": "đèn bàn làm việc",
+    "examples": [
+      {
+        "en": "I read books under a small lamp.",
+        "vi": "Tôi đọc sách dưới ánh sáng của một chiếc đèn nhỏ."
+      },
+      {
+        "en": "Please switch off the lamp.",
+        "vi": "Hãy tắt đèn."
+      },
+      {
+        "en": "There is a lamp next to my bed.",
+        "vi": "Có một chiếc đèn bên cạnh giường tôi."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a desk lamp",
+        "vi": "đèn bàn làm việc"
+      },
+      {
+        "en": "a bedside lamp",
+        "vi": "đèn đầu giường"
+      },
+      {
+        "en": "a floor lamp",
+        "vi": "đèn cây đặt trên sàn"
+      },
+      {
+        "en": "a street lamp",
+        "vi": "đèn đường"
+      },
+      {
+        "en": "switch on a lamp",
+        "vi": "bật đèn"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-curtain",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "curtain",
+    "ipa": "/ˈkɜː.tən/",
+    "pos": "Danh từ",
+    "meaning": "rèm cửa; màn che.",
+    "example": "I open the curtains every morning.",
+    "translation": "Tôi mở rèm cửa mỗi sáng.",
+    "collocation": "open the curtains",
+    "collocationMeaning": "mở rèm cửa",
+    "examples": [
+      {
+        "en": "I open the curtains every morning.",
+        "vi": "Tôi mở rèm cửa mỗi sáng."
+      },
+      {
+        "en": "The blue curtain is too long.",
+        "vi": "Chiếc rèm màu xanh quá dài."
+      },
+      {
+        "en": "Please close the curtains before bed.",
+        "vi": "Hãy kéo rèm lại trước khi đi ngủ."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "open the curtains",
+        "vi": "mở rèm cửa"
+      },
+      {
+        "en": "close the curtains",
+        "vi": "kéo rèm lại"
+      },
+      {
+        "en": "draw the curtains",
+        "vi": "kéo rèm (mở hoặc đóng tùy ngữ cảnh)"
+      },
+      {
+        "en": "a shower curtain",
+        "vi": "rèm phòng tắm"
+      },
+      {
+        "en": "heavy curtains",
+        "vi": "rèm dày, nặng"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-bowl",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "bowl",
+    "ipa": "/bəʊl/",
+    "pos": "Danh từ",
+    "meaning": "bát, tô (đựng thức ăn hoặc đồ vật nhỏ).",
+    "example": "I have a bowl of rice for lunch.",
+    "translation": "Tôi ăn một bát cơm vào bữa trưa.",
+    "collocation": "a bowl of soup",
+    "collocationMeaning": "một tô súp",
+    "examples": [
+      {
+        "en": "I have a bowl of rice for lunch.",
+        "vi": "Tôi ăn một bát cơm vào bữa trưa."
+      },
+      {
+        "en": "Put the fruit in this bowl.",
+        "vi": "Hãy đặt trái cây vào chiếc tô này."
+      },
+      {
+        "en": "She washes the bowl after breakfast.",
+        "vi": "Cô ấy rửa bát sau bữa sáng."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a bowl of soup",
+        "vi": "một tô súp"
+      },
+      {
+        "en": "a bowl of rice",
+        "vi": "một bát cơm"
+      },
+      {
+        "en": "a salad bowl",
+        "vi": "tô đựng salad"
+      },
+      {
+        "en": "a cereal bowl",
+        "vi": "bát ăn ngũ cốc"
+      },
+      {
+        "en": "a mixing bowl",
+        "vi": "tô dùng để trộn nguyên liệu"
+      }
+    ]
+  },
+  {
+    "id": "sinh-hoat-hang-ngay-cooker",
+    "topic": "Sinh hoạt hằng ngày",
+    "word": "cooker",
+    "ipa": "/ˈkʊk.ə(r)/",
+    "pos": "Danh từ",
+    "meaning": "bếp nấu (Anh–Anh); nồi nấu trong các từ ghép.",
+    "example": "We have a gas cooker in the kitchen.",
+    "translation": "Chúng tôi có một bếp gas trong nhà bếp.",
+    "collocation": "a gas cooker",
+    "collocationMeaning": "bếp gas",
+    "examples": [
+      {
+        "en": "We have a gas cooker in the kitchen.",
+        "vi": "Chúng tôi có một bếp gas trong nhà bếp."
+      },
+      {
+        "en": "Switch off the cooker after cooking.",
+        "vi": "Hãy tắt bếp sau khi nấu ăn."
+      },
+      {
+        "en": "My mother uses a rice cooker every day.",
+        "vi": "Mẹ tôi dùng nồi cơm điện mỗi ngày."
+      }
+    ],
+    "collocations": [
+      {
+        "en": "a gas cooker",
+        "vi": "bếp gas"
+      },
+      {
+        "en": "an electric cooker",
+        "vi": "bếp điện"
+      },
+      {
+        "en": "a rice cooker",
+        "vi": "nồi cơm điện"
+      },
+      {
+        "en": "a pressure cooker",
+        "vi": "nồi áp suất"
+      },
+      {
+        "en": "switch off the cooker",
+        "vi": "tắt bếp"
+      }
+    ]
   }
 ]
