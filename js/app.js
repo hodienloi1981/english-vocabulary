@@ -131,7 +131,7 @@ function showCard() {
   const item = current();
   flipped = false;
   $("position").replaceChildren(element("b", index + 1), " / " + deck.length);
-  const n = Math.min(deck.length, 20);
+  const n = Math.min(deck.length, 120);
   $("track").replaceChildren(...Array.from({ length: n }, (_, i) =>
     element("i", "", i < n * (index + 1) / deck.length ? "passed" : "")));
   $("art").src = "./assets/" + (art.get(item.topic) || "study") + ".svg";
